@@ -1,0 +1,1500 @@
+{
+  "_info": "CityCot University FAQ Database. Ku dar ama wax ka beddel su'aalaha halkan; app.py ma u baahna in la taabto.",
+  "offices": [
+    {
+      "key": "Admission Office",
+      "title": "Admission Office",
+      "desc": "Codsiga gelitaanka jaamacadda, shuruudaha admission-ka, iyo hubinta dukumentiyada.",
+      "icon": "fa-graduation-cap",
+      "faqs": [
+        {
+          "question": "Shuruudaha guud",
+          "answer": "Shuruudaha guud (marka lagu daro kuwa barnaamijka gaarka u ah) waa: waxbarasho dugsi sare oo dhammaystiran iyo Shahaadada Dugsiga Sare oo ay bixisay Wasaaradda Waxbarashada, Dhaqanka iyo Tacliinta Sare; inaad ku gudubtay imtixaanka shahaadiga ah; inaad ku guulaysatay Imtixaanka Gelitaanka Jaamacadaha Qaranka Puntland ama qiimaynta gelitaanka gudaha ee Citycot; da'da ugu yar oo ah 17 sano; shahaadada dhalashada; iyo khidmadda Admission/Registration oo ah $20 (hal mar). Dukumentiga wuxuu sheegayaa afar sawir su'aashan, balse su'aasha dukumentiyada codsiga waxay sheegaysaa laba sawir; fadlan xafiiska ka xaqiiji tirada saxda ah.",
+          "keywords": [
+            "shuruudaha guud",
+            "shuruudaha gelitaanka",
+            "shuruudaha admission",
+            "maxaa lagu galaa",
+            "da'da ugu yar",
+            "khidmadda admission",
+            "What are the admission requirements?",
+            "What qualifications do I need to join?",
+            "How old must I be to apply?",
+            "Maxaa la iga rabaa si aan jaamacadda u galo?",
+            "Shuruudaha gelitaanka maxay yihiin?",
+            "Da'da ugu yar ee la igu aqbalayo waa imisa?"
+          ],
+          "answer_en": "General requirements (in addition to programme-specific ones): completed secondary education and a Secondary School Certificate issued by the Ministry of Education, Culture and Higher Education; a pass in the national certificate exam; a pass in the Puntland National University Entrance Exam or Citycot's internal entrance assessment; a minimum age of 17; a birth certificate; and the one-time Admission/Registration fee of $20. The document mentions four photos for this question, but the application documents question mentions two photos; please confirm the exact number with the office.",
+          "question_en": "What are the general admission requirements?"
+        },
+        {
+          "question": "Dukumentiyada codsiga",
+          "answer": "Dukumentiyada codsiga waa Shahaadada Dugsiga Sare ee asalka ah iyo transcript-ka (natiijooyinka), Kaarka Aqoonsiga Qaranka ama baasaboor, laba sawir oo passport-size ah, iyo shahaadada dhalashada. Ardayda ka imanaysa jaamacad kale waxay keenayaan transcript-yada jaamacaddii hore iyo dukumentiyada wareejinta. Jaamacaddu waxay codsan kartaa dukumentiyada asalka ah ama nuqullo la xaqiijiyay. Fiiro gaar ah: dukumentiga wuxuu meel kale ku sheegayaa afar sawir; tirada saxda ah xafiiska ka xaqiiji.",
+          "keywords": [
+            "dukument",
+            "waraaq",
+            "shahaado",
+            "transcript",
+            "sawir",
+            "passport",
+            "aqoonsi",
+            "document",
+            "Which documents do I need to apply?",
+            "What papers should I submit?",
+            "Do I need my original certificates?",
+            "Waraaqo noocee ah ayaan codsiga ku lifaaqayaa?",
+            "Dukumentiyada admission-ka maxay yihiin?",
+            "Shahaadooyinkee ayaan keenayaa?"
+          ],
+          "answer_en": "The application documents are: the original Secondary School Certificate and transcript (results), a National ID card or passport, two passport-size photos, and a birth certificate. Students coming from another university also bring their previous university transcripts and transfer documents. The university may ask for original documents or certified copies. Note: the document mentions four photos elsewhere; please confirm the exact number with the office.",
+          "question_en": "What documents do I need to apply?"
+        },
+        {
+          "question": "Habka codsiga",
+          "answer": "Codsiga waxaa lagu samayn karaa Xafiiska Admission-ka/Registrar-ka (Nakhiil, Dabaqa 2aad – City Campus): buuxi foomka codsiga oo keen dukumentiyada. Dukumentigu sidoo kale wuxuu sheegayaa in online looga diiwaangelan karo website-ka jaamacadda adigoo dooranaya “Admission” oo buuxinaya foomka codsiga; cinwaanka website-ka kuma qorna dukumentiga.",
+          "keywords": [
+            "sidee loo codsadaa",
+            "sida loo codsado",
+            "codsiga online",
+            "online",
+            "webstie",
+            "website",
+            "foomka codsiga",
+            "xagee laga codsadaa",
+            "How do I apply to the university?",
+            "Can I apply online?",
+            "Where do I submit my application?",
+            "Sideen jaamacadda u codsadaa?",
+            "Xagee ka buuxiyaa foomka codsiga?",
+            "Online ma iska codsan karaa?"
+          ],
+          "answer_en": "You can apply at the Admission/Registrar Office (Al-Nakheel Building, 2nd floor – City Campus): fill in the application form and bring your documents. The document also says you can register online on the university website by choosing “Admission” and filling in the application form; the website address is not given in the document.",
+          "question_en": "How do I apply?"
+        },
+        {
+          "question": "Waqtiga codsiga",
+          "answer": "Dukumentigu wuxuu sheegayaa in admission-ka sannad-dugsiyeedka 2026/2027 uu furmay 1 September 2026 uuna xirmayo 15 November 2026. Taariikhahan iyo in codsigu weli furan yahay ka xaqiiji Xafiiska Admission-ka.",
+          "keywords": [
+            "goorma ayaa codsiga",
+            "goormase wuu xirmaa",
+            "taariikhda codsiga",
+            "deadline",
+            "xirmayaa",
+            "furmay",
+            "When does admission open and close?",
+            "What is the application deadline?",
+            "Are applications still open?",
+            "Goorma ayuu codsigu furmaa ama xirmaa?",
+            "Goorma ayay tahay maalinta ugu dambaysa?",
+            "Codsigu wali ma furan yahay?"
+          ],
+          "answer_en": "According to the document, admission for the 2026/2027 academic year opened on 1 September 2026 and closes on 15 November 2026. Please confirm these dates, and whether applications are still open, with the Admission Office.",
+          "question_en": "When is the application period?"
+        },
+        {
+          "question": "Intake-ka xiga",
+          "answer": "Sannad-dugsiyeedku wuxuu socdaa September ilaa May, wuxuuna ka kooban yahay laba semester. Dukumentigu wuxuu sheegayaa in intake-ka xiga ee caadiga ahi bilaabmayo September 2027; xafiiska ka xaqiiji.",
+          "keywords": [
+            "intake",
+            "ardayda cusub",
+            "bilaabmaa",
+            "sannad-dugsiyeed",
+            "When does the next intake start?",
+            "When can new students begin?",
+            "When does the next academic year start?",
+            "Goorma ayuu intake-ka xiga bilaabmaa?",
+            "Ardayda cusub goormay bilaabayaan?"
+          ],
+          "answer_en": "The academic year runs from September to May and has two semesters. According to the document, the next regular intake starts in September 2027; please confirm with the office.",
+          "question_en": "When is the next intake?"
+        },
+        {
+          "question": "Imtixaanka gelitaanka",
+          "answer": "Haa. Codsaduhu waa inuu ku guulaystaa qiimaynta gelitaanka gudaha ee Jaamacadda Citycot. Dukumentigu ma faahfaahinayo maaddooyinka ama taariikhda imtixaanka. Haddii aad ku dhacdo, dukumentigu wuxuu kugula talinayaa inaad la xiriirto Xafiiska Arrimaha Ardayda iyo Dean-ka kulliyaddaada. Faahfaahinta xafiiska ka xaqiiji.",
+          "keywords": [
+            "imtixaan gelitaan",
+            "imtixaanka gelitaanka",
+            "imtixaanka aqbalaadda",
+            "maxaa lagu imtixanaa",
+            "ku dhacay",
+            "Do I have to take an entrance exam?",
+            "What happens if I fail the admission test?",
+            "Is there an admission test?",
+            "Imtixaan gelitaan ma jiraa?",
+            "Haddii aan imtixaanka gelitaanka ku dhaco maxaan sameeyaa?"
+          ],
+          "answer_en": "Yes. Applicants must pass Citycot University's internal entrance assessment. The document does not give the subjects or the exam date. If you fail, the document advises you to contact the Student Affairs Office and the Dean of your faculty. Please confirm the details with the office.",
+          "question_en": "Is there an entrance exam?"
+        },
+        {
+          "question": "Natiijada ugu yar",
+          "answer": "Shuruudda guud ee ku qoran dukumentiga waa inaad ku gudubtay imtixaanka shahaadiga ah ee dugsiga sare. Ma sheegin darajo tiro ahaan ugu yar oo guud ahaan la rabo.",
+          "keywords": [
+            "natiijada ugu yar",
+            "darajada ugu yar",
+            "grade ugu yar",
+            "natiijo intee",
+            "shahaadada dugsiga sare",
+            "What is the minimum grade required?",
+            "Do I need a specific high school score?",
+            "Darajada ugu yar ee la rabo waa imisa?",
+            "Natiijo intee le'eg ayaan u baahanahay?"
+          ],
+          "answer_en": "The general requirement in the document is that you passed the secondary school certificate exam. It does not state a general minimum numerical grade.",
+          "question_en": "What is the minimum grade required?"
+        },
+        {
+          "question": "Shuruudaha barnaamijyada",
+          "answer": "Dukumentigu wuxuu xusayaa shuruudahan gaarka ah:\n• Caafimaadka: Nursing – Biology C, Chemistry C, English C; Midwifery – Biology C, Chemistry C, English C; Clinical Officer iyo Medical Lab – Biology C, Chemistry C, Physics ama Math C; Pharmacy – Chemistry C+, Biology C, Physics ama Math C; Nutrition – Biology C, Chemistry C, English ama Math C; Public Health – Biology C, English C.\n• Computing & IT: Computer Science/Software Engineering – Math B, English C (Physics C waa lagu talinayaa); IT – Math B, English C; Telecommunication Engineering – Math B, Physics B, English C.\n• Natural Resources: Marine Science – Biology C, Chemistry C, Math ama Physics C; Agriculture – Biology C, Chemistry ama Agriculture C, Math C.\n• Economic & Management: Business Administration, Banking & Finance, Islamic Banking, Procurement – Math C, English C; HRM – English C, Math ama Commerce C. Islamic Banking waxaa lagu talinayaa aqoon aasaasi ah oo diinta Islaamka ah.\n• Social Sciences: Social Work – English C iyo Geography/History/Somali/Economics C, iyadoo ku xiran barnaamijka.\n• Sharia & Law: Sharia – English C, Arabic C (waa lagu talinayaa), iyo aqoon xooggan oo diinta Islaamka iyo Qur'aanka ah.\nShuruudahan ka xaqiiji kulliyadda ama Xafiiska Admission-ka.",
+          "keywords": [
+            "shuruud gaar ah",
+            "barnaamij walba",
+            "medicine",
+            "nursing",
+            "engineering",
+            "maaddooyinka",
+            "shuruudaha barnaamijka",
+            "program",
+            "What grades do I need for my program?",
+            "What are the subject requirements for Nursing or IT?",
+            "Which subjects are required for each degree?",
+            "Koorso kasta shuruuddee looga baahan yahay?",
+            "Maaddooyinkee ayaan u baahanahay barnaamijkan?"
+          ],
+          "answer_en": "The document lists these specific requirements:\n• Health: Nursing – Biology C, Chemistry C, English C; Midwifery – Biology C, Chemistry C, English C; Clinical Officer and Medical Lab – Biology C, Chemistry C, Physics or Math C; Pharmacy – Chemistry C+, Biology C, Physics or Math C; Nutrition – Biology C, Chemistry C, English or Math C; Public Health – Biology C, English C.\n• Computing & IT: Computer Science/Software Engineering – Math B, English C (Physics C recommended); IT – Math B, English C; Telecommunication Engineering – Math B, Physics B, English C.\n• Natural Resources: Marine Science – Biology C, Chemistry C, Math or Physics C; Agriculture – Biology C, Chemistry or Agriculture C, Math C.\n• Economics & Management: Business Administration, Banking & Finance, Islamic Banking, Procurement – Math C, English C; HRM – English C, Math or Commerce C. Basic knowledge of Islamic studies is recommended for Islamic Banking.\n• Social Sciences: Social Work – English C and Geography/History/Somali/Economics C, depending on the programme.\n• Sharia & Law: Sharia – English C, Arabic C (recommended), and strong knowledge of Islamic studies and the Qur'an.\nPlease confirm these requirements with the faculty or the Admission Office.",
+          "question_en": "What are the requirements for each programme?"
+        },
+        {
+          "question": "Wareejinta ardayga",
+          "answer": "Haa. Arday ka imanaya jaamacad la aqoonsan yahay wuxuu buuxinayaa Foomka Codsiga Wareejinta (External Transfer Application – Form-06), wuxuuna keenayaa transcript-yada rasmiga ah, aqoonsiga jaamacaddii hore, iyo caddayn xaalad tacliineed oo wanaagsan haddii loo baahdo. Jaamacadda hore iyo aqoonsiga waa la xaqiijinayaa. Kulliyaddu waxay qiimaynaysaa koorsooyinka iyo dhibcaha la wareejinayo (Form-07), iyadoo eegaysa nuxurka koorsada, natiijooyinka waxbarasho, credit hours, heerka, grade-ka iyo goorta koorsada la qaatay. Habku wuxuu maraa talo-bixinta Dean-ka, dib-u-eegista Registrar-ka iyo habraaca Wasaaradda/HEMIS, ka dibna go'aanka admission-ka iyo enrolment-ka. Muddada 5 maalmood oo shaqo ah waa heer adeeg la soo jeediyay marka faylku dhammaystiran yahay; dib-u-dhaca Wasaaradda kuma jiro.",
+          "keywords": [
+            "transfer",
+            "wareejin",
+            "jaamacad kale",
+            "external transfer",
+            "Can I transfer from another university?",
+            "Will my credits transfer?",
+            "How do I transfer to Citycot?",
+            "Jaamacad kale ma ka soo wareegi karaa?",
+            "Dhibcahaygii hore ma la ii aqbalayaa?"
+          ],
+          "answer_en": "Yes. A student coming from a recognised university fills in the External Transfer Application Form (Form-06) and brings official transcripts, ID from the previous university, and proof of good academic standing if required. The previous university and its accreditation are verified. The faculty evaluates the courses and credits to be transferred (Form-07), looking at course content, learning outcomes, credit hours, level, grade and when the course was taken. The process goes through the Dean's recommendation, the Registrar's review and the Ministry/HEMIS procedure, followed by the admission and enrolment decision. The 5-working-day period is a proposed service standard once the file is complete; Ministry delays are not included.",
+          "question_en": "Can I transfer from another university?"
+        },
+        {
+          "question": "Shuruudaha Master-ka",
+          "answer": "Manual-ka admission-ka iyo Catalogue-ka 2026/2027 ee dukumentigu tixraacayo waxay daboolayaan barnaamijyada Bachelor-ka oo keliya (4 sano, 8 semester). Shuruudaha Master/postgraduate laguma sheegin; Xafiiska Admission-ka ka xaqiiji.",
+          "keywords": [
+            "master",
+            "postgraduate",
+            "graduate",
+            "shahaadada labaad",
+            "Does the university offer master's admission?",
+            "Can I apply for postgraduate studies?",
+            "Master ma laga dhigtaa jaamacadda?",
+            "Shuruudaha Master-ka maxay yihiin?"
+          ],
+          "answer_en": "The admission manual and the 2026/2027 Catalogue referred to in the document cover Bachelor's programmes only (4 years, 8 semesters). Master's/postgraduate requirements are not stated; please confirm with the Admission Office.",
+          "question_en": "What are the Master's admission requirements?"
+        },
+        {
+          "question": "Xaaladda codsiga",
+          "answer": "Dukumentigu wuxuu sheegayaa in marka aad codsato lagu siinayo Admission Card, codsigana la aqoonsanayo 2 maalmood oo shaqo gudahood. Xaaladuhu waxay noqon karaan: Admitted, Conditionally Admitted, Pending Verification, Waitlisted, Not Admitted, Incomplete, ama Referred. Go'aanka rasmiga ah waxaa laguugu soo ogeysiinayaa warqad admission; xaaladdaada kala xiriir Xafiiska Admission-ka/Registrar-ka adigoo sita lambarka tixraaca.",
+          "keywords": [
+            "xaaladda codsigayga",
+            "xaalada codsigayga",
+            "application status",
+            "hubiyo xaaladda",
+            "lambarka tixraaca",
+            "admitted",
+            "How can I check my application status?",
+            "Was my application accepted?",
+            "How do I know if I was admitted?",
+            "Sideen ku ogaan karaa xaaladda codsigayga?",
+            "Ma la i aqbalay?"
+          ],
+          "answer_en": "According to the document, when you apply you receive an Admission Card, and your application is acknowledged within 2 working days. The possible statuses are: Admitted, Conditionally Admitted, Pending Verification, Waitlisted, Not Admitted, Incomplete, or Referred. You will be notified of the official decision by an admission letter; contact the Admission/Registrar Office about your status and bring your reference number.",
+          "question_en": "How do I check my application status?"
+        },
+        {
+          "question": "Muddada jawaabta",
+          "answer": "Heerarka adeegga ee la soo jeediyay dukumentiga, marka codsigu dhammaystiran yahay, waa: aqoonsiga codsiga 2 maalmood oo shaqo; xaqiijinta dukumentiyada 5 maalmood oo shaqo; go'aanka admission-ka 10 maalmood oo shaqo; xaqiijinta enrolment-ka 5 maalmood oo shaqo kadib aqbalaadda; iyo lambarka ardayga 3 maalmood oo shaqo kadib enrolment-ka. Muddahani waa heerar la soo jeediyay ee ma aha ballan rasmi ah; xafiiska ka xaqiiji.",
+          "keywords": [
+            "muddo intee",
+            "intee le'eg",
+            "goorma la i soo jawaabo",
+            "warqadda admission",
+            "inta qaadataa",
+            "maalmo oo shaqo",
+            "processing time",
+            "How long does admission processing take?",
+            "When will I receive an admission decision?",
+            "How many working days for a response?",
+            "Jawaabta codsigu intee ayay qaadanaysaa?",
+            "Goorma ayaa warqadda admission la helayaa?"
+          ],
+          "answer_en": "The proposed service standards in the document, once the application is complete, are: application acknowledgement in 2 working days; document verification in 5 working days; admission decision in 10 working days; enrolment confirmation 5 working days after acceptance; and the student ID number 3 working days after enrolment. These are proposed standards, not an official promise; please confirm with the office.",
+          "question_en": "How long does it take to get a response to my application?"
+        },
+        {
+          "question": "Admission-ka ardayda caalamiga ah",
+          "answer": "Dukumentigu wuxuu sheegayaa in International Admission loogu talagalay ardayda haysta shahaadooyin laga helay meel ka baxsan nidaamka waxbarashada qaranka. Shahaadooyinka waxaa lagu qiimeeyaa isbarbardhig/equivalence lana xaqiijiyaa ka hor go'aanka. Baasaboor ayaa loo aqbalaa aqoonsi, waxbarashaduna waa Ingiriisi, waxaana laga yaabaa in la qaado English placement test. Shuruudaha guud iyo kuwa barnaamijku sidoo kale way khuseeyaan. Faahfaahinta xafiiska ka xaqiiji.",
+          "keywords": [
+            "international",
+            "ardayda dalka dibadda",
+            "arday caalami",
+            "dibadda ka imanaya",
+            "ardayda dalka dibaddiisa",
+            "dibaddiisa ka imanaya",
+            "shahaado dibadda",
+            "Can international students apply?",
+            "Can I apply with a foreign certificate?",
+            "What do international applicants need?",
+            "Arday dibadda ka yimid ma codsan karaa?",
+            "Shahaado dal kale laga keenay ma lagu aqbalayaa?"
+          ],
+          "answer_en": "According to the document, International Admission is for students with qualifications from outside the national education system. Certificates are assessed for equivalence and verified before a decision is made. A passport is accepted as ID, teaching is in English, and an English placement test may be required. The general and programme requirements also apply. Please confirm the details with the office.",
+          "question_en": "How do international students apply?"
+        }
+      ],
+      "title_so": "Xafiiska Qaabilaadda Ardayda"
+    },
+    {
+      "key": "Registrar Office",
+      "title": "Registrar Office",
+      "desc": "Diiwaangelinta ardayda iyo koorsooyinka, diiwaannada waxbarasho, iyo dukumentiyada ardayga.",
+      "icon": "fa-id-card",
+      "faqs": [
+        {
+          "question": "Su'aasha 14 [Diwaangelinta]: Waa maxay tallaabooyinka is-diiwaangelinta semester kasta?",
+          "answer": "Ardayda sii socota (continuing students) – semester kasta:\nRegistrar-ku wuxuu daabacaa taariikhaha diiwaangelinta, ardaygana ogeysiis ayaa loo diraa.\nHubi xaaladdaada tacliineed (academic status).\nLa kulan la-taliyahaaga tacliinta (academic adviser): dooro koorsooyinka, hubi shuruudaha hore (prerequisites).\nBuuxi oo gudbi Foomka Diiwaangelinta Koorsooyinka (Course Registration Form – Form-05).\nMaaliyaddu waxay hubinaysaa clearance-ka lacagta (bixi lacagta: Xafiiska Maaliyadda ama Sahal *120*50#, adigoo tixraac ka dhigaya lambarka ardayga).\nKulliyaddu waxay xaqiijinaysaa diiwaangelinta → Registrar-ku wuu xirayaa oo isu-dheellitirayaa xogta.\nArdayda cusub: Warqadda admission → aqbalaad → enrolment (Form-04) → lambarka ardayga → diiwaangelinta koorsooyinka → HEMIS → arday firfircoon (Active).\nWaxaad si buuxda u diiwaangashan tahay oo keliya marka dhammaan shuruudaha tacliinta, maaliyadda iyo maamulka la buuxiyo. Lacagta Semester I: 70% (1–7 Nov 2026), 30% (1–7 Dec 2026).",
+          "keywords": [
+            "tallaabooyinka is-diiwaangelinta semester kasta",
+            "course registration form",
+            "semester kasta",
+            "sahal *120*50#"
+          ],
+          "answer_en": "Continuing students – every semester:\nThe Registrar publishes the registration dates and students are notified.\nCheck your academic status.\nMeet your academic adviser: choose your courses and check the prerequisites.\nFill in and submit the Course Registration Form (Form-05).\nFinance checks your fee clearance (pay at the Finance Office or via Sahal *120*50#, using your student number as the reference).\nThe faculty confirms the registration → the Registrar closes and reconciles the records.\nNew students: admission letter → acceptance → enrolment (Form-04) → student number → course registration → HEMIS → active student.\nYou are fully registered only when all academic, financial and administrative requirements are met. Semester I fees: 70% (1–7 Nov 2026), 30% (1–7 Dec 2026).",
+          "question_en": "What are the steps to register each semester?"
+        },
+        {
+          "question": "Su'aasha 15 [Diiwaangelinta]: Goorma ayay diiwaangelintu furantaa, goormase way xirantaa?",
+          "answer": "Registrar-ku wuxuu daabacaa jadwal diiwaangelin sannadle ah oo ka kooban: taariikhda furitaanka, xiritaanka, muddada diiwaangelinta daahsan (late registration), muddada add/drop, waqtiga ugu dambeeya ee ka-bixidda, waqtiga beddelka barnaamijka, waqtiyada lacagaha iyo waqtiga imtixaanka.\n• Semester I: fasalladu waxay bilaabmeen 27–28 September 2026; Orientation-ka ardayda cusub 10–15 October 2026.\n• Lacag-bixinta Semester I: 70% 1–7 November 2026, 30% 1–7 December 2026.\n• Semester II: 2 February 2027 (Catalogue) – slide-ka orientation-ka: 27 January 2027.",
+          "keywords": [
+            "goorma ayay diiwaangelintu furantaa",
+            "jadwal diiwaangelin sannadle",
+            "semester ii",
+            "diiwaangelintu furantaa"
+          ],
+          "answer_en": "The Registrar publishes an annual registration calendar with: the opening and closing dates, the late registration period, the add/drop period, the withdrawal deadline, the programme change period, the fee deadlines and the exam period.\n• Semester I: classes started on 27–28 September 2026; new student orientation 10–15 October 2026.\n• Semester I payments: 70% on 1–7 November 2026, 30% on 1–7 December 2026.\n• Semester II: 2 February 2027 (Catalogue) – the orientation slide says 27 January 2027.",
+          "question_en": "When does registration open and close?"
+        },
+        {
+          "question": "Su'aasha 16 [Diiwaangelinta]: Maxaan u baahanahay inaan keeno marka aan is-diiwaangelinayo?",
+          "answer": "Ardayda cusub (enrolment):\nWarqadda admission-ka iyo foomka aqbalaadda (Admission Acceptance Form).\nDukumentiyada asalka ah: Shahaadada Dugsiga Sare + transcript, Kaarka Aqoonsiga Qaranka ama Baasaboor, 2 sawir baasaboor, shahaado caafimaad, shahaadada dhalashada.\nRasiidka khidmadda diiwaangelinta ($20) iyo lacagta semester-ka.\nArdayda sii socota (semester kasta):\nInaad ka gudubtay semester-kii hore adigoo leh GPA ka sareeya 2.0, oo aysan kugu soo noqon wax ka badan 3 maaddo (course).\nLambarka/kaarka ardayga iyo rasiidka lacag-bixinta (clearance-ka maaliyadda).",
+          "keywords": [
+            "maxaan u baahanahay inaan keeno",
+            "marka aan is-diiwaangelinayo",
+            "dukumentiyada is-diiwaangelinta",
+            "admission acceptance form",
+            "enrolment"
+          ],
+          "answer_en": "New students (enrolment):\nAdmission letter and Admission Acceptance Form.\nOriginal documents: Secondary School Certificate + transcript, National ID card or passport, 2 passport photos, medical certificate, birth certificate.\nReceipt for the registration fee ($20) and the semester fee.\nContinuing students (every semester):\nYou must have passed the previous semester with a GPA above 2.0 and have no more than 3 courses to repeat.\nStudent number/card and payment receipt (finance clearance).",
+          "question_en": "What do I need to bring when I register?"
+        },
+        {
+          "question": "Su'aasha 17 [Diiwaangelinta]: Ma is-diiwaangelin karaa anigoo daahay? Ma jiraa ganaax?",
+          "answer": "Haa, laakiin oo keliya muddada diiwaangelinta daahsan ee la ansixiyay (late-registration period) iyo shuruudo:\nGudbi codsi diiwaangelin daahsan oo leh sabab qoraal ah (justification).\nSarkaalka diiwaanka ayaa hubinaya inuu codsigu ku jiro muddada la oggol yahay; Registrar-ka ayaa ansixinaya ama diidaya.\nDiiwaangelinta daahsan waa inaysan dhaawicin shuruudaha tacliinta ama abuurin faa'iido aan caddaalad ahayn; waana la diiwaangelinayaa.\nHaddii muddada daahsan ay dhaaftay: codsi gaar ah (Exceptional Admission/Registration Request – Form-16).\nGanaax: circular-ka rasmiga ah ee lacagaha kuma jiro ganaax diiwaangelin daahsan. Laakiin haraag lacageed wuxuu dib u dhigi karaa diiwaangelinta wuxuuna kaa joojin karaa imtixaannada.",
+          "keywords": [
+            "is-diiwaangelin karaa anigoo daahay",
+            "diiwaangelinta daahsan",
+            "late-registration",
+            "ganaax diiwaangelin"
+          ],
+          "answer_en": "Yes, but only during the approved late-registration period and with conditions:\nSubmit a late registration request with a written justification.\nThe records officer checks that the request is within the allowed period; the Registrar approves or rejects it.\nLate registration must not harm academic requirements or create an unfair advantage, and it is recorded.\nIf the late period has passed: a special request (Exceptional Admission/Registration Request – Form-16).\nFine: the official fees circular does not include a late registration fine. However, an unpaid balance can delay your registration and stop you from sitting exams.",
+          "question_en": "Can I register late? Is there a fine?"
+        },
+        {
+          "question": "Su'aasha 18 [Diiwaangelinta]: Sidee loo daraa ama looga saaraa maaddo (add/drop), waqtigeeduse waa goorma?",
+          "answer": "Buuxi Foomka Add/Drop oo gudbi muddada add/drop ee la daabacay gudaheeda.\nSarkaalka diiwaanka ayaa habaynaya; ku-darista koorsada waxay u baahan tahay oggolaanshaha kulliyadda. Waxaa la dhammaynayaa 5 maalmood oo shaqo gudahood.\nKoorso lagama diiwaangelin karo haddii aan la gudbin shuruuddeeda hore (prerequisite), ama ka baxsan manhajka, ama culays ka badan inta la oggol yahay iyadoo aan oggolaansho jirin.\nCodsiyada ka baxsan muddada waxaa loo gudbiyaa habka diiwaangelinta daahsan (SOP-12) ama codsiga gaarka ah (Form-16).",
+          "keywords": [
+            "add/drop",
+            "daraa ama looga saaraa maaddo",
+            "foomka add/drop",
+            "prerequisite"
+          ],
+          "answer_en": "Fill in the Add/Drop Form and submit it within the published add/drop period.\nThe records officer processes it; adding a course needs faculty approval. It is completed within 5 working days.\nYou cannot register for a course if you have not passed its prerequisite, if it is outside your curriculum, or if it exceeds the allowed load without approval.\nRequests outside the period go through the late registration process (SOP-12) or a special request (Form-16).",
+          "question_en": "How do I add or drop a course, and when?"
+        },
+        {
+          "question": "Su'aasha 19 [Kaarka & Portal]: Sidee loo helaa kaarka ardayga, muddo intee le'eg ayuu qaataa?",
+          "answer": "Lambarka ardayga (Student ID number): Registrar-ka iyo ICT ayaa abuura kadib marka enrolment-ku dhammaado – 3 maalmood oo shaqo gudahood. Arday kasta wuxuu leeyahay hal lambar oo kaliya inta uu jaamacadda joogo.\nKaarka ardayga: ka qaado Xafiiska Registrar-ka, wadana rasiidka diiwaangelinta iyo sawir. Khidmadda kaarka: $10.\nKaarka waa in la wataa maalin kasta, gaar ahaan imtixaannada.",
+          "keywords": [
+            "sidee loo helaa kaarka ardayga",
+            "student id number",
+            "khidmadda kaarka"
+          ],
+          "answer_en": "Student ID number: the Registrar and ICT create it after enrolment is complete – within 3 working days. Each student has only one number for their whole time at the university.\nStudent card: collect it from the Registrar Office, bringing your registration receipt and a photo. Card fee: $10.\nYou must carry the card every day, especially during exams.",
+          "question_en": "How do I get my student ID card and how long does it take?"
+        },
+        {
+          "question": "Su'aasha 20 [Kaarka & Portal]: Kaarkii ardayga ayaa iga lumay – maxaan sameeyaa?",
+          "answer": "Isla markiiba u tag Xafiiska Registrar-ka si laguu sameeyo kaar kale; Kaarku waa shardi lagu galo imtixaannada.\nWaa inaad bixisaa $5 oo ganaax ah.\nWad rasiidka diiwaangelinta iyo rasiidka lacag-bixinta ganaaxa.",
+          "keywords": [
+            "kaarkii ardayga ayaa iga lumay",
+            "kaarka ardayga iga lumay",
+            "kaar kale",
+            "$5 dollar"
+          ],
+          "answer_en": "Go to the Registrar Office immediately to get a replacement card; the card is required to enter exams.\nYou must pay a $5 fine.\nBring your registration receipt and the receipt for paying the fine.",
+          "question_en": "I lost my student card – what should I do?"
+        },
+        {
+          "question": "Su'aasha 21 [Kaarka & Portal]: Sidee loo galaa portal-ka ardayga (student portal)?",
+          "answer": "Galitaanka ugu horreeya (first log-in):\nFur bogga login-ka ee ay kuu tilmaameen shaqaalaha ICT.\nGeli lambarka ardayga (student ID) iyo password-ka ku meel gaarka ah ee lagu siiyay.\nDooro password cusub: ugu yaraan 8 xaraf oo ay ku jiraan xarfo, lambarro iyo calaamad – ha noqon magacaaga ama lambarkaaga telefoonka.\nPassword-ka ha qorin kaarka ardayga, cidna ha la wadaagin.\nKa bax oo mar kale soo gal si aad u tijaabiso.\nFur Portal-ka si aad u aragto jadwalka koorsooyinkaaga.\nDhibaatada portal-ka ama password-ka: Xafiiska Registrar.",
+          "keywords": [
+            "sidee loo galaa portal-ka",
+            "student portal",
+            "first log-in",
+            "password-ka ku meel gaarka ah"
+          ],
+          "answer_en": "First log-in:\nOpen the login page given to you by the ICT staff.\nEnter your student ID and the temporary password you were given.\nChoose a new password: at least 8 characters with letters, numbers and a symbol – not your name or phone number.\nDo not write the password on your student card or share it with anyone.\nLog out and log in again to test it.\nOpen the Portal to see your course schedule.\nPortal or password problems: Registrar Office.",
+          "question_en": "How do I log in to the student portal?"
+        },
+        {
+          "question": "Su'aasha 22 [Dukumentiyada]: Sidee loo codsadaa transcript, muddo intee le'eg ayuu qaataa?",
+          "answer": "Codsiga transcript-ka u gudbi Xafiiska Registrar-ka, adigoo wata aqoonsigaaga (waa la xaqiijinayaa). Waxaa codsan kara ardayda hadda wax barta, ardaydii qalinjebisay iyo dhinac saddexaad oo la oggolaaday.\nRegistrar-ku wuxuu hubinayaa inaad xaq u leedahay iyo inaan waajibaad (lacag/maktabad) kaa harin – haddii ay jiraan waxaa loo gudbinayaa Maaliyadda/Maktabadda ka hor bixinta.\nMuddada: 5–10 maalmood oo shaqo (heer adeeg la soo jeediyay).\nTranscript-ka qalinjebinta wuxuu ku jiraa khidmadda qalinjebinta ($250).",
+          "keywords": [
+            "sidee loo codsadaa transcript",
+            "codsiga transcript-ka",
+            "transcript-ka qalinjebinta"
+          ],
+          "answer_en": "Submit your transcript request to the Registrar Office with your ID (it will be verified). Current students, graduates and authorised third parties can request it.\nThe Registrar checks that you are eligible and have no outstanding obligations (fees/library) – if there are any, you are referred to Finance/Library before it is issued.\nTime: 5–10 working days (proposed service standard).\nThe graduation transcript is included in the graduation fee ($250).",
+          "question_en": "How do I request a transcript and how long does it take?"
+        },
+        {
+          "question": "Su'aasha 23 [Dukumentiyada]: Sidee iyo goorma ayaaqaadan karaa shahaadada qalinjebinta?",
+          "answer": "Shahaadada waxaa la bixiyaa kadib hubinta qalinjebinta (Graduation Academic Audit):\nKulliyaddu waxay hubinaysaa inaad dhammaysay dhammaan shuruudaha barnaamijka; Registrar-ku wuxuu xaqiijinayaa diiwaankaaga (Final Registration & Academic Record Clearance – Form-18).\nWaxaa lagugu darayaa liiska qalinjebiyayaasha ee la ansixiyay, kadibna Registrar-ka ayaa ku siinaya transcript-ka iyo shahaadada.\nKhidmadda qalinjebinta $250 (Semester 7: $125, Semester 8: $125) waxay daboolaysaa xafladda, buugga thesis-ka, shahaadooyinka iyo transcript-ka. Circular-ku wuxuu kaloo sheegaa Diploma Certificate $120.\nXafladda qalinjebinta: 12 December 2026.",
+          "keywords": [
+            "shahaadada qalinjebinta",
+            "graduation academic audit",
+            "diploma certificate"
+          ],
+          "answer_en": "The certificate is issued after the Graduation Academic Audit:\nThe faculty checks that you have completed all programme requirements; the Registrar verifies your record (Final Registration & Academic Record Clearance – Form-18).\nYou are added to the approved graduates list, and then the Registrar gives you your transcript and certificate.\nThe graduation fee of $250 (Semester 7: $125, Semester 8: $125) covers the ceremony, the thesis book, the certificates and the transcript. The circular also lists a Diploma Certificate at $120.\nGraduation ceremony: 12 December 2026.",
+          "question_en": "How and when can I collect my graduation certificate?"
+        },
+        {
+          "question": "Su'aasha 24 [Dukumentiyada]: Sidee loo helaa warqad xaqiijinaysa inaan arday ahay?",
+          "answer": "Weydiiso Xafiiska Registrar-ka warqad qoraal ah oo xaqiijinaysa diiwaangelintaada (written confirmation of registration).\n• Testimonial Certificate (warqad markhaati) waxay ku kacdaa $10.",
+          "keywords": [
+            "warqad xaqiijinaysa inaan arday ahay",
+            "testimonial certificate",
+            "written confirmation of registration"
+          ],
+          "answer_en": "Ask the Registrar Office for a written confirmation of registration.\n• A Testimonial Certificate costs $10.",
+          "question_en": "How do I get a letter confirming I am a student?"
+        },
+        {
+          "question": "Su'aasha 25 [Dukumentiyada]: Sidee loo saxaa magaca ama xogta shakhsiga ah ee diiwaanka ku qoran?",
+          "answer": "Diiwaanka ardayga waxaa lagu saxi karaa oo keliya hab rasmi ah:\nBuuxi Foomka Saxitaanka Diiwaanka (Academic Record Correction Form – Form-15): lambarka ardayga, xogta khaldan, xogta saxda ah.\nKu lifaaq caddayn (tusaale: Kaarka Aqoonsiga Qaranka, baasaboor, shahaadada dugsiga sare ama shahaadada dhalashada).\nSarkaalka diiwaanka ayaa xaqiijinaya → maamulka la oggol yahay ayaa ansixinaya.\nSaxitaanka waxaa lagu sameeyaa SIS iyadoo la hayo raad-raac (audit trail), HEMIS-kana waa lagu cusboonaysiiyaa, adigana waa lagu ogeysiinayaa.\nMuddada: 5 maalmood oo shaqo kadib xaqiijinta (heer adeeg la soo jeediyay).",
+          "keywords": [
+            "sidee loo saxaa magaca",
+            "xogta shakhsiga ah",
+            "record correction form",
+            "form-15"
+          ],
+          "answer_en": "A student record can only be corrected through the official process:\nFill in the Academic Record Correction Form (Form-15): student number, incorrect information, correct information.\nAttach proof (e.g. National ID card, passport, secondary school certificate or birth certificate).\nThe records officer verifies it → the authorised administrator approves it.\nThe correction is made in the SIS with an audit trail, HEMIS is updated, and you are notified.\nTime: 5 working days after verification (proposed service standard).",
+          "question_en": "How do I correct my name or personal details in my record?"
+        },
+        {
+          "question": "Su'aasha 26 [Isbeddel & Fasax]: Ma beddeli karaa barnaamijka / department-ka? Sidee?",
+          "answer": "Haa – waa 'Internal Programme Transfer':\nWaxaa la oggol yahay oo keliya labada toddobaad ee ugu horreeya semester-ka (waqtiga beddelka barnaamijka).\nBuuxi Foomka Internal Programme Transfer (Form-08).\nLa-taliyahaaga tacliinta ayaa dib u eegaya → hubinta xaq-u-yeelashada (shuruudaha gelitaanka barnaamijka cusub).\nKulliyadda aad u guurayso ayaa ansixinaysa, qiimayn dhibcaha (credit) ayaa la samaynayaa haddii loo baahdo.\nRegistrar-ka ayaa ansixinaya → SIS iyo HEMIS waa la cusboonaysiinayaa → diiwaangelin cusub.\nMuddada: 10 maalmood oo shaqo kadib codsiga dhammaystiran.\nBeddelka shift-ka (subax/galab) ama habka waxbarashada (study mode): Dean-ka iyo Registrar-ka. Ogsoonow in lacagta semester-ku ku kala duwan tahay barnaamijyada.",
+          "keywords": [
+            "ma beddeli karaa barnaamijka",
+            "internal programme transfer",
+            "beddelka shift-ka",
+            "form-08"
+          ],
+          "answer_en": "Yes – this is an 'Internal Programme Transfer':\nIt is allowed only in the first two weeks of the semester (the programme change period).\nFill in the Internal Programme Transfer Form (Form-08).\nYour academic adviser reviews it → eligibility check (entry requirements of the new programme).\nThe receiving faculty approves it, and credits are evaluated if needed.\nThe Registrar approves it → SIS and HEMIS are updated → new registration.\nTime: 10 working days after a complete request.\nChanging shift (morning/afternoon) or study mode: the Dean and the Registrar. Note that semester fees differ between programmes.",
+          "question_en": "Can I change my programme or department? How?"
+        },
+        {
+          "question": "Su'aasha 27 [Isbeddel & Fasax]: Ma dib u dhigi karaa waxbarashada semester (deferral / leave)?",
+          "answer": "Haa. Dib-u-dhigista (deferral) iyo ka-bixidda ku meel gaarka ah way jiraan:\nBuuxi Foomka Isbeddelka Xaaladda Ardayga (Student Status Change Form – Form-14) oo u gudbi Registrar-ka adigoo sii maraya Dean-ka.\nDib-u-eegis tacliineed iyo mid maaliyadeed ayaa la samaynayaa → Registrar-ka ayaa ansixinaya → SIS iyo HEMIS waa la cusboonaysiinayaa → waxaa lagu siinayaa xaqiijin qoraal ah.\nMuddada: 5 maalmood oo shaqo kadib codsiga dhammaystiran.\nLa hadal Registrar-ka 3-da toddobaad ee ugu horreeya semester-ka – haddii kale waxaad bixinaysaa lacagta semester-ka oo dhan.\nMuddada dib-u-dhigista la oggolaaday laguma xisaabiyo muddada ugu badan ee waxbarashada.\nMarka aad soo laabanayso: habka dib-u-gelitaanka (Readmission) – codsi, dib-u-eegis diiwaankaaga, talo kulliyadda, go'aanka Registrar-ka, re-enrolment iyo diiwaangelin.\nFasax gaaban (short leave): u sheeg Xafiiska Arrimaha Ardayda iyo macallinka koorsada.",
+          "keywords": [
+            "dib u dhigi karaa waxbarashada",
+            "deferral",
+            "short leave",
+            "student status change form"
+          ],
+          "answer_en": "Yes. Deferral and temporary withdrawal are available:\nFill in the Student Status Change Form (Form-14) and submit it to the Registrar through the Dean.\nAn academic and financial review is done → the Registrar approves → SIS and HEMIS are updated → you receive written confirmation.\nTime: 5 working days after a complete request.\nSpeak to the Registrar within the first 3 weeks of the semester – otherwise you pay the full semester fee.\nAn approved deferral period does not count toward the maximum study period.\nWhen you return: the Readmission process – application, review of your record, faculty recommendation, Registrar decision, re-enrolment and registration.\nShort leave: inform the Student Affairs Office and your course lecturer.",
+          "question_en": "Can I defer my studies for a semester (deferral / leave)?"
+        },
+        {
+          "question": "Su'aasha 28 [Isbeddel & Fasax]: Sidee looga baxaa jaamacadda (withdrawal)?",
+          "answer": "Buuxi Foomka Isbeddelka Xaaladda Ardayga (Form-14 – Withdrawal) oo u gudbi Registrar-ka adigoo sii maraya Dean-ka.\nDib-u-eegis tacliineed iyo mid maaliyadeed (clearance) → Registrar-ka ayaa ansixinaya → xaaladdaada waxaa laga dhigayaa 'Withdrawn' SIS iyo HEMIS → waxaa lagu siinayaa xaqiijin qoraal ah (5 maalmood oo shaqo).\nLa hadal Registrar-ka 3-da toddobaad ee ugu horreeya semester-ka – haddii kale waxaad bixinaysaa lacagta semester-ka oo dhan.\nHaddii aad u wareegayso jaamacad kale: Transfer-Out Fee $80.\nHaddii aad mar dambe soo laabato, waxaad raacaysaa habka Readmission.",
+          "keywords": [
+            "sidee looga baxaa jaamacadda",
+            "withdrawal",
+            "transfer-out fee"
+          ],
+          "answer_en": "Fill in the Student Status Change Form (Form-14 – Withdrawal) and submit it to the Registrar through the Dean.\nAcademic and financial review (clearance) → the Registrar approves → your status is set to 'Withdrawn' in SIS and HEMIS → you receive written confirmation (5 working days).\nSpeak to the Registrar within the first 3 weeks of the semester – otherwise you pay the full semester fee.\nIf you are transferring to another university: Transfer-Out Fee $80.\nIf you come back later, you follow the Readmission process.",
+          "question_en": "How do I withdraw from the university?"
+        },
+        {
+          "question": "Su'aasha 29 [Qalinjebinta]: Waa maxay shuruudaha qalinjebinta (credits, lacag, mashruuc)?",
+          "answer": "Si aad u qalinjebiso, kulliyadda iyo Registrar-ka ayaa hubinaya (Graduation Academic Audit, Form-18) inaad buuxisay:\nDhammaan koorsooyinka barnaamijka iyo credit hours-ka loo baahan yahay. Programme Booklet 2026/27: 130–140 credit hours iyadoo ku xiran barnaamijka (tusaale: Nursing 136, Computer Science 136, Pharmacy 140, Business Admin 132, Public Administration 130).\nField Attachment (Semester 6), Internship (Semester 8) iyo qaybaha caafimaadka/sheybaarka haddii barnaamijku leeyahay.\nMashruuca: Research Project I (proposal, Semester 7) iyo Research Project II (thesis + difaac, Semester 8). Baaritaanka originality: March 2027; difaaca: 4–8 April 2027.\nCGPA-da ugu yar (2.0) ee xeerarka tacliinta dhigayaan, iyo in hubinta daacadnimada tacliinta (academic integrity) ay nadiif tahay.\nLacag: khidmadda qalinjebinta $250 (Semester 7: $125, Semester 8: $125) + nadiifinta dhammaan waajibaadka maaliyadda.",
+          "keywords": [
+            "shuruudaha qalinjebinta",
+            "credits, lacag, mashruuc",
+            "credit hours",
+            "research project"
+          ],
+          "answer_en": "To graduate, the faculty and the Registrar check (Graduation Academic Audit, Form-18) that you have completed:\nAll programme courses and the required credit hours. Programme Booklet 2026/27: 130–140 credit hours depending on the programme (e.g. Nursing 136, Computer Science 136, Pharmacy 140, Business Admin 132, Public Administration 130).\nField Attachment (Semester 6), Internship (Semester 8) and clinical/lab components if your programme has them.\nProject: Research Project I (proposal, Semester 7) and Research Project II (thesis + defence, Semester 8). Originality check: March 2027; defence: 4–8 April 2027.\nThe minimum CGPA (2.0) set by the academic regulations, and a clear academic integrity check.\nFees: graduation fee $250 (Semester 7: $125, Semester 8: $125) + clearance of all financial obligations.",
+          "question_en": "What are the graduation requirements (credits, fees, project)?"
+        },
+        {
+          "question": "Su'aasha 30 [Qalinjebinta]: Goorma ayay dhacdaa xafladda qalinjebinta, sidee loo diiwaangeliyaa?",
+          "answer": "Xafladda qalinjebinta waxay dhacaysaa 12 December 2026 (Academic Calendar 2026/2027).\nSi aad uga qaybgasho: waa inaad ku jirtaa liiska qalinjebiyayaasha ee Golaha Tacliintu ansixiyay, oo aad bixisay khidmadda qalinjebinta ($250 – waxay daboolaysaa xafladda, buugga thesis-ka, shahaadooyinka iyo transcript-ka), laguna nadiifiyay waajibaadka.",
+          "keywords": [
+            "goorma ayay dhacdaa xafladda qalinjebinta",
+            "xafladda qalinjebinta",
+            "12 december 2026"
+          ],
+          "answer_en": "The graduation ceremony takes place on 12 December 2026 (Academic Calendar 2026/2027).\nTo take part, you must be on the graduates list approved by the Academic Board, have paid the graduation fee ($250 – it covers the ceremony, the thesis book, the certificates and the transcript), and have cleared all obligations.",
+          "question_en": "When is the graduation ceremony and how do I register for it?"
+        }
+      ],
+      "title_so": "Xafiiska Diiwaangelinta"
+    },
+    {
+      "key": "Finance Office",
+      "title": "Finance Office",
+      "desc": "Khidmadaha waxbarashada, lacag-bixinta semester-ka, iyo xaqiijinta lacagaha ardayga.",
+      "icon": "fa-wallet",
+      "faqs": [
+        {
+          "question": "Su'aasha 31 [Lacagaha]: Waa imisa lacagta waxbarashada barnaamij kasta (semester / sannad)? (Fadlan liis ku lifaaq)",
+          "answer": "Lacagta waxbarashada barnaamijyada waa sidan:\n• Health Science: $250\n• Medical Laboratory: $300\n• IT: $280\n• Business: $240\n• Marine Science iyo Agriculture: $80",
+          "keywords": [
+            "lacagta waxbarashada barnaamij kasta",
+            "tuition fee by program",
+            "healthy science",
+            "marine,agriculture",
+            "How much is tuition for my course?",
+            "What are the fees for each program?",
+            "How much do I pay per semester or year?",
+            "Lacagta semester-kaygu waa imisa?",
+            "Kooraskayga lacagtiisu waa imisa?",
+            "Kulliyad kasta kharashkeedu waa imisa?",
+            "lacagta IT",
+            "IT fee",
+            "IT tuition",
+            "lacagta business",
+            "lacagta health science",
+            "lacagta medical laboratory",
+            "lacagta marine",
+            "lacagta agriculture",
+            "How much is the tuition fee?",
+            "lacagta",
+            "lacag",
+            "fees",
+            "tuition",
+            "lacagta jaamacadda",
+            "university fees",
+            "kharashka jaamacadda",
+            "kharashka",
+            "How much does the university cost?",
+            "Jaamacaddu imisa ayay ku kacdaa?",
+            "lacagta waa imisa",
+            "lacagtu waa imisa",
+            "lacagteeda waa imisa",
+            "how much are the fees",
+            "how much is the fee"
+          ],
+          "answer_en": "Tuition fees by programme:\n• Health Science: $250\n• Medical Laboratory: $300\n• IT: $280\n• Business: $240\n• Marine Science and Agriculture: $80",
+          "question_en": "How much is the tuition fee for each programme (per semester / year)?"
+        },
+        {
+          "question": "Su'aasha 32 [Lacagaha]: Waa imisa lacagta codsiga (application fee)?",
+          "answer": "Codsigu waa bilaash – lacag codsi (application fee) ma jirto.",
+          "keywords": [
+            "lacagta codsiga",
+            "application fee",
+            "Is there an application fee?",
+            "How much does applying cost?",
+            "Do I pay to submit my application?",
+            "Lacagta codsigu waa imisa?",
+            "Codsigu lacag ma leeyahay?"
+          ],
+          "answer_en": "Applying is free – there is no application fee.",
+          "question_en": "How much is the application fee?"
+        },
+        {
+          "question": "Su'aasha 33 [Lacagaha]: Ma jirtaa lacag diiwaangelin (registration fee)? Waa imisa?",
+          "answer": "Haa, waa jirtaa. Lacagta diiwaangelintu (registration fee) waa $20.",
+          "keywords": [
+            "lacag diiwaangelin",
+            "registration fee",
+            "How much is the registration fee?",
+            "Do new students pay a registration fee?",
+            "Lacag diiwaangelin ma jirtaa?",
+            "Isdiiwaangelintu imisa ayay tahay?"
+          ],
+          "answer_en": "Yes. The registration fee is $20.",
+          "question_en": "Is there a registration fee? How much is it?"
+        },
+        {
+          "question": "Su'aasha 34 [Lacagaha]: Waa imisa lacagaha kale: imtixaan, qalinjebin, transcript, kaar beddel?",
+          "answer": "Lacagaha kale waa:\n• Imtixaan: $15\n• Qalinjebin: $250\n• Transcript: $7\n• Kaar beddel: $10",
+          "keywords": [
+            "lacagaha kale",
+            "kaar beddel",
+            "qalinjebin transcript",
+            "other fees",
+            "How much are exam, graduation and transcript fees?",
+            "What other charges do students pay?",
+            "Kaarka beddelkiisu waa imisa?",
+            "Transcript-ka iyo qalinjebintu imisa ayay ku kacaan?",
+            "Lacagaha kale maxay yihiin?"
+          ],
+          "answer_en": "Other fees:\n• Exam: $15\n• Graduation: $250\n• Transcript: $7\n• Card replacement: $10",
+          "question_en": "How much are the other fees: exam, graduation, transcript, card replacement?"
+        },
+        {
+          "question": "Su'aasha 35 [Lacag bixinta]: Sidee loo bixiyaa lacagta (bangi, EVC/Zaad/Sahal, cashier)? Lambarrada akoonnada?",
+          "answer": "Lacagta waxaa lagu bixin karaa akoonnada jaamacadda: 1234568765 iyo 9087654238.\nSidoo kale waxaad ku bixin kartaa Xafiiska Maaliyadda ama Sahal *120*50#, adigoo tixraac ka dhigaya lambarka ardayga.",
+          "keywords": [
+            "sidee loo bixiyaa lacagta",
+            "lambarrada akoonnada",
+            "evc/zaad/sahal",
+            "bank account numbers",
+            "How can I pay my tuition?",
+            "What is the bank account number?",
+            "Can I pay by Zaad, EVC or Sahal?",
+            "Lacagta xagee ku bixiyaa?",
+            "Lambarka akoonka lacagta lagu shubo waa kee?",
+            "How do I pay semester fees?",
+            "Sideen u bixiyaa kharashka semester-ka?",
+            "how can I pay my fees"
+          ],
+          "answer_en": "You can pay into the university accounts: 1234568765 and 9087654238.\nYou can also pay at the Finance Office or via Sahal *120*50#, using your student number as the reference.",
+          "question_en": "How do I pay my fees (bank, EVC/Zaad/Sahal, cashier)? What are the account numbers?"
+        },
+        {
+          "question": "Su'aasha 36 [Lacag bixinta]: Goorma ayaa ugu dambeysa in lacagta la bixiyo semester kasta?",
+          "answer": "Lacagta semester-ka waa in la bixiyaa ugu dambayn 10 maalmood ka hor imtixaanka.",
+          "keywords": [
+            "goorma ayaa ugu dambeysa in lacagta la bixiyo",
+            "payment deadline",
+            "bixiyo semester kasta",
+            "When is the tuition payment deadline?",
+            "When must semester fees be paid?",
+            "Goorma ayaa lacagta semester-ka la bixinayaa?",
+            "Maalinta ugu dambaysa ee lacag bixintu waa goorma?",
+            "goorma ayaa lacagta la bixiyaa",
+            "goorma la bixiyaa lacagta",
+            "lacagta goorma la bixiyaa",
+            "when do I pay my fees",
+            "when should I pay tuition"
+          ],
+          "answer_en": "Semester fees must be paid no later than 10 days before the exam.",
+          "question_en": "What is the deadline for paying fees each semester?"
+        },
+        {
+          "question": "Su'aasha 37 [Lacag bixinta]: Ma bixin karaa lacagta qaybo-qaybo (installments)? Sidee?",
+          "answer": "Haa, waad u bixin kartaa qaybo: 75% marka hore, inta harsanna ka hor final exam-ka.",
+          "keywords": [
+            "lacagta qaybo-qaybo",
+            "installments",
+            "bixin karaa lacagta",
+            "Can I pay tuition in installments?",
+            "Can I pay in parts?",
+            "Lacagta qaybo ma u bixin karaa?",
+            "75% hadda inta kalena goorma ayaan bixinayaa?"
+          ],
+          "answer_en": "Yes, you can pay in parts: 75% first, and the rest before the final exam.",
+          "question_en": "Can I pay my fees in installments? How?"
+        },
+        {
+          "question": "Su'aasha 38 [Lacag bixinta]: Maxaa dhacaya haddii aan lacagta daahiyo? Ma jiraa ganaax?",
+          "answer": "Haddii aad lacagta daahiso, laguuma oggolaanayo inaad gasho imtixaanka.",
+          "keywords": [
+            "haddii aan lacagta daahiyo",
+            "late payment",
+            "ganaax lacagta",
+            "What happens if I pay late?",
+            "Is there a late payment fine?",
+            "Haddii lacagtu iga daahdo maxaa dhacaya?",
+            "Ganaax ma la iga qaadayaa haddii aan daahiyo?"
+          ],
+          "answer_en": "If you pay late, you will not be allowed to sit the exam.",
+          "question_en": "What happens if I pay late? Is there a fine?"
+        },
+        {
+          "question": "Su'aasha 39 [Lacag bixinta]: Sidee ayaan u helaa rasiidka lacagta aan bixiyay?",
+          "answer": "Marka aad lacagta bixiso, rasiid (boono) ayaa laguu jarayaa.",
+          "keywords": [
+            "rasiidka lacagta",
+            "receipt for my payment",
+            "rasiid",
+            "How do I get a payment receipt?",
+            "Can I get proof that I paid?",
+            "Rasiidka lacag bixinta sideen ku helaa?",
+            "Yaa ii siinaya rasiidka?"
+          ],
+          "answer_en": "When you pay, you are given a receipt.",
+          "question_en": "How do I get a receipt for my payment?"
+        },
+        {
+          "question": "Su'aasha 40 [Lacag bixinta]: Haddii aanan lacagta dhammaystirin, ma geli karaa imtixaanka?",
+          "answer": "Maya, ma geli kartid imtixaanka ilaa aad lacagta dhammaystirto.",
+          "keywords": [
+            "lacagta dhammaystirin",
+            "ma geli karaa imtixaanka",
+            "unpaid fees exam",
+            "Can I sit exams if I still owe tuition?",
+            "Do unpaid fees stop me from taking exams?",
+            "Lacagta oo aanan dhamayn imtixaan ma geli karaa?",
+            "Haraaga lacagta ma iga hor istaagayaa imtixaanka?"
+          ],
+          "answer_en": "No, you cannot sit the exam until you have paid your fees in full.",
+          "question_en": "If I haven't paid my fees in full, can I sit the exam?"
+        },
+        {
+          "question": "Su'aasha 41 [Lacag bixinta]: Sidee ayaan ku ogaan karaa haraaga (balance) lacagta lagu leeyahay?",
+          "answer": "Haraaga lacagta lagu leeyahay waxaad ka ogaan kartaa App-ka jaamacadda.",
+          "keywords": [
+            "haraaga",
+            "balance lacagta",
+            "balance owing",
+            "How do I check my outstanding balance?",
+            "How much do I still owe?",
+            "Haraaga lacagta sideen u hubiyaa?",
+            "Lacag intee le'eg ayaa igu maqan?"
+          ],
+          "answer_en": "You can check your outstanding balance in the university app.",
+          "question_en": "How can I check my outstanding balance?"
+        },
+        {
+          "question": "Su'aasha 42 [Lacag celin]: Ma jirtaa lacag celin (refund) haddii aan ka baxo? Shuruudaha?",
+          "answer": "Haa, lacagta waa laguu soo celinayaa.",
+          "keywords": [
+            "lacag celin",
+            "refund",
+            "ka baxo lacag",
+            "Can I get a refund if I withdraw?",
+            "What is the refund policy?",
+            "Haddii aan jaamacadda ka tago lacagtayda ma la ii soo celinayaa?",
+            "Lacag celin ma jirtaa?"
+          ],
+          "answer_en": "Yes, your money will be refunded.",
+          "question_en": "Is there a refund if I withdraw? What are the conditions?"
+        },
+        {
+          "question": "Su'aasha 43 [Deeqaha]: Ma jiraan deeqo waxbarasho (scholarships)? Shuruudaha iyo sida loo codsado?",
+          "answer": "Scholarship-ku waa laba qaab:\n1. Jaamacaddu waxay deeqaha u dirtaa dugsiyada sare, kadibna dugsigu wuxuu siiyaa ardayda.\n2. Ardayga iyo waalidkiis ayaa si toos ah uga codsan kara jaamacadda.",
+          "keywords": [
+            "deeqo waxbarasho",
+            "scholarships",
+            "scholarship",
+            "Are scholarships available?",
+            "How can I apply for financial aid?",
+            "Deeq waxbarasho ma heli karaa?",
+            "Sideen scholarship u codsadaa?"
+          ],
+          "answer_en": "There are two types of scholarship:\n1. The university sends scholarships to secondary schools, and the school then gives them to students.\n2. The student and their parent can apply directly to the university.",
+          "question_en": "Are there scholarships? What are the requirements and how do I apply?"
+        },
+        {
+          "question": "Su'aasha 44 [Deeqaha]: Ma jiraa qiimo dhimis (discount) – walaalo, ardayda heerka sare gaara, iwm?",
+          "answer": "Haa, qiimo dhimis (discount) waa la siiyaa ardayda walaalaha ah iyo ardayda heerka sare gaara.",
+          "keywords": [
+            "qiimo dhimis",
+            "discount",
+            "walaalo",
+            "ardayda heerka sare",
+            "Are sibling discounts available?",
+            "Do top students get a discount?",
+            "Arday walaalo ah qiimo dhimis ma helaan?",
+            "Ardayga darajo fiican keena discount ma helayaa?"
+          ],
+          "answer_en": "Yes, discounts are given to siblings and to high-achieving students.",
+          "question_en": "Are there discounts (siblings, top students, etc.)?"
+        }
+      ],
+      "title_so": "Xafiiska Maaliyadda"
+    },
+    {
+      "key": "Examination Office",
+      "title": "Examination Office",
+      "desc": "Jadwalka imtixaannada, kaararka imtixaanka, natiijooyinka, iyo arrimaha imtixaanada.",
+      "icon": "fa-file-signature",
+      "faqs": [
+        {
+          "question": "SU’AALKA 1: Goorma ayay dhacaan imtixaanaada midterm-ka? (When are the midterm exams?)",
+          "answer": "Imtixaannada midterm-ka waxay dhacaan bartamaha semester-ka (November).",
+          "keywords": [
+            "goorma ayay dhacaan imtixaanaada midterm-ka",
+            "midterm",
+            "mid semester"
+          ],
+          "answer_en": "Midterm exams take place in the middle of the semester (November)."
+        },
+        {
+          "question": "SU’AALKA 2: Goorma ayay dhacaan imtixaanaada final-ka? (When are the final exams?)",
+          "answer": "Imtixaannada final-ka waxay dhacaan January 2027.",
+          "keywords": [
+            "goorma ayay dhacaan imtixaanaada final-ka",
+            "final exams",
+            "imtixaanaada final"
+          ],
+          "answer_en": "Final exams take place in January 2027."
+        },
+        {
+          "question": "SU’AALKA 3: Xagee laga helaa jadwalka imtixaanaada? (Where can I find the exam timetable?)",
+          "answer": "Jadwalka imtixaannada waxaa laga helaa:\n1. Darbiga (noticeboard) ayaa lagu soo dhejiyaa.\n2. WhatsApp group-ka ardayda ayaa loo diraa.\n3. App-ka jaamacadda ayaa lagu soo dhigaa.",
+          "keywords": [
+            "xagee laga helaa jadwalka imtixaanaada",
+            "exam timetable",
+            "jadwalka imtixaanaada",
+            "jadwalka exam"
+          ],
+          "answer_en": "You can find the exam timetable:\n1. Posted on the noticeboard.\n2. Sent to the students' WhatsApp group.\n3. Posted on the university app."
+        },
+        {
+          "question": "SU’AALKA 4: Waa maxay xeerarka imtixaanka (waxa la keeni karo, waqtiga, iwm)? (What are the exam rules?)",
+          "answer": "1. Khiyaanada (cheating) waa mamnuuc, waana in laga fogaadaa.\n2. Waqtiga imtixaanka loogu talagalay lama dhaafi karo.",
+          "keywords": [
+            "xeerarka imtixaanka",
+            "what are the exam rules",
+            "waxa la keeni karo",
+            "wakhtiga loogu talagalay"
+          ],
+          "answer_en": "1. Cheating is forbidden and must be avoided.\n2. The time allowed for the exam cannot be exceeded."
+        },
+        {
+          "question": "SU’AALKA 5: Maxaa looga baahan yahay ardayga si uu imtixaan u galo (imaanshaha %, lacag)? (What is required to be eligible for exams (attendance %, fees)?",
+          "answer": "Si aad imtixaan u gasho waxaa lagaa rabaa: aqoonsigaaga (ID), inaad bixisay lacagta (fee), iyo inaad tahay arday si joogto ah wax u dhigta (attendance).",
+          "keywords": [
+            "maxaa looga baahan yahay ardayga si uu imtixaan u galo",
+            "eligible for exams",
+            "imaanshaha",
+            "exam eligibility"
+          ],
+          "answer_en": "To sit an exam you need: your ID, your fees paid, and to be a student who attends classes regularly.",
+          "question_so": "Maxaa looga baahan yahay ardayga si uu imtixaan u galo (imaanshaha %, lacag)?",
+          "question_en": "What is required to be eligible for exams (attendance %, fees)?"
+        },
+        {
+          "question": "SU’AALKA 6: Waa maxay ciqaabta khiyaanada imtixaanka (cheating)? (What is the penalty for cheating in an exam?)",
+          "answer": "Ardayga khiyaano sameeya waxaa la marinayaa xeer-ciqaabeedka imtixaanka, taas oo ah in maaddadaas laga joojiyo.",
+          "keywords": [
+            "ciqaabta khiyaanada",
+            "penalty for cheating",
+            "cheating penalty"
+          ],
+          "answer_en": "A student who cheats is dealt with under the exam disciplinary rules, which means being stopped from that subject."
+        },
+        {
+          "question": "SU’AALKA 7: Goorma iyo xagee lagu soo saaraa natiijooyinka? (When and where are exam results released?)",
+          "answer": "Natiijooyinka waxaa lagu soo saaraa App-ka jaamacadda ama portal-ka.",
+          "keywords": [
+            "goorma iyo xagee lagu soo saaraa natiijooyinka",
+            "exam results",
+            "natiijooyinka imtixaanka"
+          ],
+          "answer_en": "Results are released on the university app or the portal."
+        },
+        {
+          "question": "SU’AALKA 8: Sidee loo xisaabiyaa GPA-da, waa maxay nidaamka darajaynta (A, B, C...)? (How is GPA calculated and what is the grading system?)",
+          "answer": "GPA-da waxaa lagu xisaabiyaa miisaan gaaraya 5. GPA 2.0 ama ka sareysa waa pass (gudbay); wixii ka hooseeya 2.0 waa failed (dhacay).",
+          "keywords": [
+            "sidee loo xisaabiyaa gpa",
+            "grading system",
+            "nidaamka darajaynta"
+          ],
+          "answer_en": "GPA is calculated on a scale up to 5. A GPA of 2.0 or above is a pass; below 2.0 is a fail."
+        },
+        {
+          "question": "SU’AALKA 9: Sidee loo qaybiyaa dhibcaha maaddada (attendance, assignments, midterm, final)? (How are course marks distributed (attendance, assignments, midterm, final)?",
+          "answer": "Mid Term = 20%\nAssignment / Class Activity = 20%\nAttendance = 10%  \nFinal = 50%",
+          "keywords": [
+            "sidee loo qaybiyaa dhibcaha maaddada",
+            "course marks distributed",
+            "assignment / class activity",
+            "attendance assignments midterm"
+          ],
+          "answer_en": "Midterm = 20%\nAssignment / Class Activity = 20%\nAttendance = 10%\nFinal = 50%",
+          "question_so": "Sidee loo qaybiyaa dhibcaha maaddada (attendance, assignments, midterm, final)?",
+          "question_en": "How are course marks distributed (attendance, assignments, midterm, final)?"
+        },
+        {
+          "question": "SU’AALKA 10: Sidee loo sameeyaa rafcaan natiijada (re-marking)? Muddo iyo lacag? (How do I appeal an exam result? Deadline and fee?)",
+          "answer": "Ardaygu wuxuu soo qoraa warqad codsi ah, kadibna waraaqda imtixaanka dib ayaa loo eegayaa. Lacag (fee) ma laha, laakiin haddii aan khalad la helin, ardayga 10 dhibcood (marks) ayaa laga jarayaa.",
+          "keywords": [
+            "sidee loo sameeyaa rafcaan natiijada",
+            "re-marking",
+            "appeal an exam result",
+            "rafcaan natiijo"
+          ],
+          "answer_en": "The student writes a request letter, and the exam paper is then reviewed again. There is no fee, but if no error is found, 10 marks are deducted from the student."
+        },
+        {
+          "question": "SU’AALKA 11: Sidee loo gala imtixaanka resit / supplementary? Lacag ma leedahay? (How do I sit a resit exam? Is there a fee?)",
+          "answer": "Imtixaanka resit-ka jadwal gaar ah ayaa loo sameeyaa. Lacagtiisu waa $15.",
+          "keywords": [
+            "sidee loo gala imtixaanka resit",
+            "supplementary",
+            "resit exam",
+            "imtixaanka resit"
+          ],
+          "answer_en": "A separate timetable is made for resit exams. The fee is $15."
+        },
+        {
+          "question": "SU’AALKA 12: Haddii aan imtixaan seego (jiro, xaalad degdeg ah), maxaan sameeyaa? (What if I miss an exam due to sickness or emergency?)",
+          "answer": "Waxaa laguu oggolaanayaa inaad dib u gasho imtixaanka (re-exam).",
+          "keywords": [
+            "haddii aan imtixaan seego",
+            "miss an exam",
+            "seego imtixaan",
+            "re-exam",
+            "xaalad degdeg ah"
+          ],
+          "answer_en": "You will be allowed to sit the exam again (re-exam)."
+        },
+        {
+          "question": "Goorma ayay dhacaan imtixaannada? (When are the exams?)",
+          "question_so": "Goorma ayay dhacaan imtixaannada?",
+          "question_en": "When are the exams?",
+          "answer": "• Imtixaannada midterm-ka: bartamaha semester-ka (November).\n• Imtixaannada final-ka: January 2027.",
+          "answer_en": "• Midterm exams: the middle of the semester (November).\n• Final exams: January 2027.",
+          "keywords": [
+            "goorma la galaa imtixaanka",
+            "goorma ayaa la galaa examka",
+            "imtixaanku goorma waa",
+            "when is the exam",
+            "when are exams",
+            "exam dates",
+            "taariikhda imtixaanka",
+            "goorma imtixaan"
+          ]
+        }
+      ],
+      "title_so": "Xafiiska Imtixaanaadka"
+    },
+    {
+      "key": "Academic Affairs / Dean's Office",
+      "title": "Academic Affairs / Dean's Office",
+      "desc": "Jadwalka fasallada, qorshaha waxbarashada, koorsooyinka, iyo hagidda arrimaha tacliinta.",
+      "icon": "fa-calendar-days",
+      "faqs": [
+        {
+          "question": "1. Waa kuwee kuliyadaha jaamacaddu leedahay? (What faculties does the university have?)",
+          "answer": "Jaamacaddu waxay leedahay kulliyadahan:\n1. Faculty of Computer and Information Technology (FCIT)\n2. Faculty of Health Science\n3. Faculty of Natural Resources and Environmental Science\n4. Faculty of Social Science and BBA",
+          "keywords": [
+            "kuliyadaha",
+            "kulliyadaha",
+            "faculties",
+            "faculty",
+            "Imisa kulliyadood ayay jaamacaddu leedahay?",
+            "What faculties does the university have?",
+            "Which faculties are there?",
+            "Kulliyadaha jaamacadda waa kuwee?"
+          ],
+          "answer_en": "The university has these faculties:\n1. Faculty of Computer and Information Technology (FCIT)\n2. Faculty of Health Science\n3. Faculty of Natural Resources and Environmental Science\n4. Faculty of Social Science and BBA"
+        },
+        {
+          "question": "2. Waa maxay barnaamijyada waxbarasho ee la bixiyo (Bachelor, Diploma, Master)? (What programs are offered (Bachelor, Diploma, Master)?)",
+          "answer": "Jaamacaddu waxay bixisaa barnaamijyada heerka Bachelor's degree.",
+          "keywords": [
+            "barnaamijyada waxbarasho",
+            "programs offered",
+            "bachelor",
+            "diploma",
+            "master",
+            "degree",
+            "What programs are offered?",
+            "Do you offer a Master's degree?",
+            "Diploma ma la bixiyaa?",
+            "Heerarka waxbarasho ee la bixiyo waa kuwee?"
+          ],
+          "answer_en": "The university offers Bachelor's degree programmes.",
+          "question_so": "Waa maxay barnaamijyada waxbarasho ee la bixiyo (Bachelor, Diploma, Master)?",
+          "question_en": "What programs are offered (Bachelor, Diploma, Master)?"
+        },
+        {
+          "question": "3. Muddo intee le’eg ayuu qaataa barnaamij kasta? (How long is each program?)",
+          "answer": "Barnaamij kasta wuxuu qaataa 4 sano (8 semester).",
+          "keywords": [
+            "muddo intee le'eg",
+            "how long is each program",
+            "imisa sano",
+            "program duration",
+            "How many years is the degree?",
+            "Barnaamijku imisa sano ayuu qaataa?",
+            "Shahaadada imisa sano lagu dhammeeyaa?"
+          ],
+          "answer_en": "Each programme takes 4 years (8 semesters)."
+        },
+        {
+          "question": "4. Maxaa lagu bartaa barnaamij kasta, shaqooyinkee ayuu u horseedaa? (What does each program cover and what careers does it lead to?)",
+          "answer": "Tusaale ahaan, Kulliyadda FCIT waxaa lagu bartaa: Information Technology, Software Engineering iyo Computer Science.\nShaqooyinka: waxaad noqon kartaa shaqaale ka shaqeeya cilmiga aad baratay, freelancer, ama waxaad bilaabi kartaa startup business, iwm.",
+          "keywords": [
+            "maxaa lagu bartaa",
+            "careers",
+            "shaqooyinkee",
+            "what does each program cover",
+            "job opportunities",
+            "What jobs can I get after graduating?",
+            "Shaqo noocee ah ayaan heli karaa marka aan qalinjebiyo?",
+            "What will I study in this program?"
+          ],
+          "answer_en": "For example, the FCIT faculty teaches Information Technology, Software Engineering and Computer Science.\nCareers: you can work in the field you studied, work as a freelancer, or start your own startup business, etc."
+        },
+        {
+          "question": "5. Luqaddee ayaa wax lagu dhigaa? (What is the language of instruction?)",
+          "answer": "Waxbarashada waxaa lagu dhigaa luqadda Ingiriisiga (English).",
+          "keywords": [
+            "luqaddee",
+            "language of instruction",
+            "luqadda waxbarashada",
+            "english",
+            "What language are classes taught in?",
+            "Af Soomaali ma lagu dhigaa?",
+            "Luqadda fasallada waa tee?"
+          ],
+          "answer_en": "Classes are taught in English."
+        },
+        {
+          "question": "6. Ma jiraan fasallo galab, habeen ama weekend ah? (Are there evening or weekend classes?)",
+          "answer": "Haa, waa jiraan fasallo galab, habeen ama weekend ah.",
+          "keywords": [
+            "fasallo galab",
+            "habeen",
+            "weekend",
+            "evening classes",
+            "weekend classes",
+            "Are there evening classes?",
+            "Fasal habeen ah ma jiraa?",
+            "Can I study at the weekend?"
+          ],
+          "answer_en": "Yes, there are afternoon, evening or weekend classes."
+        },
+        {
+          "question": "7. Goorma ayuu bilaabmaa semester-ku, goormase dhammaadaa? (When does the semester start and end?)",
+          "answer": "Sannad-dugsiyeedku wuxuu bilaabmaa September, wuxuuna socdaa ilaa May (laba semester).",
+          "keywords": [
+            "semester bilaabmaa",
+            "semester start",
+            "semester end",
+            "dhammaadaa",
+            "When does the semester start?",
+            "Goorma ayuu dugsigu furmaa?",
+            "Goorma ayay jaamacaddu furmaysaa?",
+            "Goormee jaamacadda la furayaa?",
+            "Goorma ayay jaamacaddu bilaabmaysaa?",
+            "Jaamacaddu goormay furmaysaa?",
+            "Goorma ayaa jaamacadda la furayaa?",
+            "Goormee ayaa jamacada lafur aa?",
+            "Goormee ayaa jaamacada la furaa?",
+            "When does the academic year end?"
+          ],
+          "answer_en": "The academic year starts in September and runs until May (two semesters)."
+        },
+        {
+          "question": "8. Goorma ayay yihiin fasaxyada iyo nasashada semester-ka? (When are the holidays and semester breaks?)",
+          "answer": "Fasaxa weyn wuxuu socdaa May ilaa August.",
+          "keywords": [
+            "fasaxyada",
+            "nasashada",
+            "holidays",
+            "semester breaks",
+            "vacation",
+            "fasax",
+            "When is the summer break?",
+            "Fasaxu goorma ayuu yahay?",
+            "When are the holidays?"
+          ],
+          "answer_en": "The main break runs from May to August."
+        },
+        {
+          "question": "9. Xaggee laga helaa kalandarka waxbarashada iyo jadwalka fasallada? (Where can I find the academic calendar and class timetable?)",
+          "answer": "Kalandarka waxbarashada waxaa laga helayaa Xafiiska Arrimaha Waxbarashada (Academic Office), jadwalka fasalladana waxaa laga helayaa xafiisyada kulliyadaha.",
+          "keywords": [
+            "kalandarka waxbarashada",
+            "academic calendar",
+            "jadwalka fasallada",
+            "class timetable",
+            "timetable",
+            "Where can I find my class timetable?",
+            "Jadwalka fasallada xagee ka helaa?",
+            "Kalandarka xagee laga helaa?"
+          ],
+          "answer_en": "The academic calendar is available from the Academic Affairs Office, and the class timetable from the faculty offices."
+        },
+        {
+          "question": "10. Imaanshaha ugu yar ee fasalka (attendance %) waa imisa? (What is the minimum attendance required?)",
+          "answer": "Imaanshaha (attendance) ugu yar ee fasalka waa 90%.",
+          "keywords": [
+            "imaanshaha ugu yar",
+            "minimum attendance",
+            "attendance %",
+            "attendance percentage",
+            "How many classes can I miss?",
+            "Imisa boqolkiiba ayaa la rabaa inaan fasalka imaado?",
+            "What is the minimum attendance required?"
+          ],
+          "answer_en": "The minimum class attendance is 90%."
+        },
+        {
+          "question": "11. Maaddo aan ku dhacay sidee dib loogu qaataa (repeat course)? (How do I repeat a course I failed?)",
+          "answer": "Maaddada aad ku dhacday waxaad dib ugu qaadanaysaa adigoo gala re-exam (imtixaan celis).",
+          "keywords": [
+            "maaddo aan ku dhacay",
+            "repeat course",
+            "failed course",
+            "dib loogu qaataa",
+            "How do I repeat a course I failed?",
+            "Maaddo aan ku dhacay maxaan sameeyaa?",
+            "I failed a subject, what now?"
+          ],
+          "answer_en": "You retake a failed course by sitting a re-exam."
+        },
+        {
+          "question": "12. Imisa credit ayaa ugu badnaan la qaadan karaa semester-kiiba? (What is the maximum number of credits per semester?)",
+          "answer": "Kulliyadda FCIT, ugu badnaan waxaa la qaadan karaa 49 credits.",
+          "keywords": [
+            "imisa credit",
+            "maximum credits",
+            "credits per semester",
+            "credit hours",
+            "How many credits can I take?",
+            "Credit-ka ugu badan waa imisa?",
+            "Maximum credit load per semester"
+          ],
+          "answer_en": "In the FCIT faculty, the maximum is 49 credits."
+        },
+        {
+          "question": "13. Internship / practicum ma qasab baa? Sidee loo helaa? (Is an internship required? How do I get one?)",
+          "answer": "Maya, internship-ku qasab ma aha. Ardayga u baahan waa inuu codsadaa.",
+          "keywords": [
+            "internship",
+            "practicum",
+            "qasab",
+            "Is an internship required?",
+            "Sideen internship u helaa?",
+            "Internship ma qasab baa?",
+            "How do I get an internship?"
+          ],
+          "answer_en": "No, an internship is not compulsory. Students who want one must apply for it."
+        },
+        {
+          "question": "14. Mashruuca qalinjebinta (thesis) goorma ayaa la bilaabaa, waa maxay habka? (What is the process for the final year project / thesis?)",
+          "answer": "Ardaygu marka uu gaaro Semester 7 ayaa laga rabaa inuu bilaabo mashruuca qalinjebinta (Final Year Project – FYP).",
+          "keywords": [
+            "mashruuca qalinjebinta",
+            "thesis",
+            "final year project",
+            "fyp",
+            "research project",
+            "When do I start my thesis?",
+            "Mashruuca qalinjebinta goorma la bilaabaa?",
+            "How does the final project work?"
+          ],
+          "answer_en": "Students are expected to start their Final Year Project (FYP) when they reach Semester 7."
+        },
+        {
+          "question": "15. Ma leeyahay la-taliye waxbarasho (academic advisor)? Sidee loo helaa? (Do I have an academic advisor? How do I find them?)",
+          "answer": "Haa, waad leedahay. Si aad u hesho la-taliyahaaga waxbarasho, u tag xafiiska kulliyaddaada.",
+          "keywords": [
+            "la-taliye waxbarasho",
+            "academic advisor",
+            "adviser",
+            "advisor",
+            "Who is my academic advisor?",
+            "La-taliyahayga sideen ku helaa?",
+            "Do I have an advisor?"
+          ],
+          "answer_en": "Yes, you have one. To find your academic advisor, go to your faculty office."
+        }
+      ],
+      "title_so": "Xafiiska Arrimaha Tacliinta / Hormuudka"
+    },
+    {
+      "key": "Student Affairs Office",
+      "title": "Student Affairs Office",
+      "desc": "Taageerada ardayda, daryeelka ardayga, hawlaha ardayda, iyo adeegyada nolosha jaamacadda.",
+      "icon": "fa-users-rectangle",
+      "faqs": [
+        {
+          "question": "Taageero",
+          "answer": "Student Affairs Office ayaa hagta arrimaha taageerada iyo daryeelka ardayda. U tag xafiiska si laguu tilmaamo adeegga ama qofka ku habboon baahidaada.",
+          "keywords": [
+            "Where can I get student support?",
+            "Who can I talk to about student welfare?",
+            "I need help with a student issue",
+            "Taageerada ardayga xagee ka helaa?",
+            "Arrin i haysata yaan kala hadlaa?",
+            "Yaa ka shaqeeya daryeelka ardayda?"
+          ],
+          "answer_en": "The Student Affairs Office handles student support and welfare. Visit the office and they will direct you to the right service or person for your needs.",
+          "question_en": "Where can I get student support?"
+        },
+        {
+          "question": "Ma jiraan kooxaha / naadiyada ardayda? Sidee lagu biiraa? (Are there student clubs? How do I join?)",
+          "answer": "",
+          "answer_en": "",
+          "keywords": [
+            "naadiyada",
+            "kooxaha ardayda",
+            "student clubs",
+            "club"
+          ]
+        },
+        {
+          "question": "Jaamacaddu ma bixisaa gaadiid? Waddooyinka iyo qiimaha? (Does the university provide transport? Routes and cost?)",
+          "answer": "",
+          "answer_en": "",
+          "keywords": [
+            "gaadiid",
+            "transport",
+            "bus",
+            "baska"
+          ]
+        },
+        {
+          "question": "Ma jiraa hoy ardayeed (hostel)? (Is there student accommodation (hostel)?)",
+          "answer": "",
+          "answer_en": "",
+          "keywords": [
+            "hoy ardayeed",
+            "hostel",
+            "accommodation",
+            "dormitory"
+          ],
+          "question_so": "Ma jiraa hoy ardayeed (hostel)?",
+          "question_en": "Is there student accommodation (hostel)?"
+        },
+        {
+          "question": "Ma jirtaa la-talin (counselling) ardayda dhibaato qabta? Yaan la hadlaa? (Is counselling available? Who can I talk to?)",
+          "answer": "",
+          "answer_en": "",
+          "keywords": [
+            "la-talin",
+            "counselling",
+            "counseling",
+            "counselor"
+          ]
+        },
+        {
+          "question": "Ma jirtaa adeeg caafimaad / gargaar degdeg ah (first aid) xerada? (Is there a health / first aid service on campus?)",
+          "answer": "",
+          "answer_en": "",
+          "keywords": [
+            "caafimaad",
+            "first aid",
+            "clinic",
+            "health service"
+          ]
+        },
+        {
+          "question": "Ma jiraan isboorti iyo dhaqdhaqaaqyo kale? (Are there sports and other activities?)",
+          "answer": "",
+          "answer_en": "",
+          "keywords": [
+            "isboorti",
+            "sports",
+            "football",
+            "kubadda"
+          ]
+        },
+        {
+          "question": "Ma jiraa adeeg shaqo raadin (career services)? (Are there career / job placement services?)",
+          "answer": "",
+          "answer_en": "",
+          "keywords": [
+            "shaqo raadin",
+            "career services",
+            "job placement",
+            "career"
+          ]
+        },
+        {
+          "question": "Sidee loo gudbiyaa cabasho (complaint)? (How do I submit a complaint?)",
+          "answer": "",
+          "answer_en": "",
+          "keywords": [
+            "cabasho",
+            "complaint",
+            "dacwad"
+          ]
+        },
+        {
+          "question": "Waa maxay xeerka anshaxa ardayda iyo lebbiska? (What is the student code of conduct and dress code?)",
+          "answer": "",
+          "answer_en": "",
+          "keywords": [
+            "xeerka anshaxa",
+            "lebbiska",
+            "code of conduct",
+            "dress code"
+          ]
+        },
+        {
+          "question": "Ma jiraa urur ardayeed (student union)? Sidee loo doortaa? (Is there a student union? How is it elected?)",
+          "answer": "",
+          "answer_en": "",
+          "keywords": [
+            "urur ardayeed",
+            "student union",
+            "union"
+          ]
+        }
+      ],
+      "title_so": "Xafiiska Arrimaha Ardayda"
+    },
+    {
+      "key": "Library",
+      "title": "Library",
+      "desc": "Buugaagta, agabka cilmi-baarista, adeegyada maktabadda, iyo meelaha wax-akhriska.",
+      "icon": "fa-book",
+      "faqs": [
+        {
+          "question": "SU'AAL 82: Waa maxay saacadaha furitaanka maktabadda? (What are the library opening hours?)",
+          "answer": "Saacadaha furitaanka maktabadda:\n• Subaxnimo: 7:00 – 12:00 duhurnimo\n• Galabnimo: 4:00 – 8:00 habeennimo",
+          "keywords": [
+            "saacadaha furitaanka maktabadda",
+            "saacadaha furitaanka maktabada",
+            "library opening hours",
+            "opening hours",
+            "goorma ayay maktabaddu furantaa",
+            "xillimaa maktabada lafuraa",
+            "xillima maktabada lafuraa",
+            "xillimaa maktabad la furaa",
+            "xillimaa maktabadu furan tahay",
+            "goorma ayaa maktabaddu xirmaa",
+            "maktabadda goormay xirmaa",
+            "maktabadda ma furan tahay",
+            "maktabadu ma furan tahay",
+            "xillima maktabaddu furantaa",
+            "xillima maktabada furantaa",
+            "maktabadda ilaa goorma ayay furan tahay",
+            "maktabadu saacadee ayay xirmaa",
+            "what time does the library open",
+            "what time does the library close",
+            "when is the library open",
+            "is the library open today"
+          ],
+          "answer_en": "Library opening hours:\n• Morning: 7:00 am – 12:00 noon\n• Afternoon/evening: 4:00 pm – 8:00 pm"
+        },
+        {
+          "question": "SU'AAL 83: Sidee buug loo amaahdaa, imisa maalmood, ganaax ma leeyahay daahitaanku? (How do I borrow a book, for how long, and what is the late fine?)",
+          "answer": "Si aad buug u amaahato: tag maktabadda, dooro buugga aad rabto, kadibna u sheeg shaqaalaha maktabadda inaad rabto inaad amaahato oo tus aqoonsigaaga. Waxaa la diiwaangelinayaa magacaaga, buugga aad qaadatay iyo qiimihiisa, waxaana laguu sheegayaa taariikhda aad ku soo celinayso.\nHaa, daahitaanku ganaax wuu leeyahay: haddii aadan buugga ku soo celin waqtiga lagu siiyay, waxaa dhici karta in imtixaanka laguu oggolaan waayo.",
+          "keywords": [
+            "sidee buug loo amaahdaa",
+            "ganaax ma leeyahay daahitaanku",
+            "borrow a book",
+            "late fine",
+            "buug amaah"
+          ],
+          "answer_en": "To borrow a book: go to the library, choose the book you want, tell the library staff you want to borrow it and show your ID. Your name, the book and its price are recorded, and you are told the date by which you must return it.\nYes, late returns are penalised: if you do not return the book on time, you may not be allowed to sit your exam."
+        },
+        {
+          "question": "SU'AAL 84: Ma jirtaa maktabad online (e-library)? Sidee lagu galaa? (Is there an e-library? How do I access it?)",
+          "answer": "Haa, waa jiraan maktabado online ah (digital libraries) oo aad buugaag ka akhrisan karto ama ka iibsan karto. Waxaa lagu galaa online adigoo isticmaalaya taleefan ama kombiyuutar.",
+          "keywords": [
+            "maktabad online",
+            "e-library",
+            "digital libraries",
+            "sidee lagu galaa"
+          ],
+          "answer_en": "Yes, there are online (digital) libraries where you can read or buy books. You access them online using a phone or a computer."
+        },
+        {
+          "question": "SU'AAL 85: Ma jiraan kombiyuutarro iyo meel wax lagu daabaco (print)? (Are there computers and printing in the library?)",
+          "answer": "Haa, maktabadda waxaa ku jira kombiyuutarro iyo printer-ro wax lagu daabaco.",
+          "keywords": [
+            "kombiyuutarro iyo meel wax lagu daabaco",
+            "printing in the library",
+            "printero",
+            "daabaco"
+          ],
+          "answer_en": "Yes, the library has computers and printers."
+        }
+      ],
+      "title_so": "Maktabadda"
+    },
+    {
+      "key": "ICT Office",
+      "title": "ICT Office",
+      "desc": "Caawinta LMS, Wi-Fi-ga jaamacadda, email-ka ardayga, portal-ka, iyo dhibaatooyinka farsamada.",
+      "icon": "fa-laptop",
+      "faqs": [
+        {
+          "question": "SU'AALKA 1: • Sidee ayaan ugu xirmaa Wi-Fi-ga jaamacadda? (How do I connect to the campus Wi-Fi?)",
+          "answer": "Wi-Fi-ga waxaa inta badan bixiya shirkadaha isgaarsiinta. Si aad ugu xirato waxaad u baahan tahay router iyo xirmo internet; habka isku xirka waxaad ka heli kartaa shirkadda isgaarsiinta. Haddii aad dhibaato ku qabto internet-ka jaamacadda, la xiriir Xafiiska ICT.",
+          "keywords": [
+            "sidee ayaan ugu xirmaa wi-fi",
+            "connect to the campus wi-fi",
+            "campus wi-fi",
+            "isku xirmaa wifi"
+          ],
+          "answer_en": "Wi-Fi is usually provided by telecom companies. To connect you need a router and an internet package; the telecom company can show you how to set it up. If you have a problem with the university internet, contact the ICT Office."
+        },
+        {
+          "question": "SU'AALKA 2: • Ma leeyahay e-mail jaamacadeed? Sidee loo helaa? (Do I get a university email? How?)",
+          "answer": "Haa. Email-ka jaamacadda waxaa sameeya Xafiiska HR, waxaana loo sameeyaa shaqaalaha (staff) jaamacadda.",
+          "keywords": [
+            "e-mail jaamacadeed",
+            "university email",
+            "email jaamacadeed"
+          ],
+          "answer_en": "Yes. University email accounts are created by the HR Office, and they are made for university staff."
+        },
+        {
+          "question": "SU'AALKA 3: • Password-ki portal-ka ayaan ilaawey, maxaan sameeyaa? (I forgot my portal password - what should I do?)",
+          "answer": "Haddii aad ilowdo password-ka portal-ka, waxaad ku beddeli kartaa 'Forgot password' adigoo isticmaalaya email-kii aad hore ugu soo gashay. Haddii kale, la xiriir System Manager-ka si uu kaaga caawiyo beddelka password-ka.",
+          "keywords": [
+            "password-ki portal-ka ayaan ilaawey",
+            "forgot my portal password",
+            "passwordka portalka",
+            "forget password",
+            "reset password",
+            "change password",
+            "LMS password",
+            "password-ka beddel",
+            "password-ka LMS",
+            "beddel password"
+          ],
+          "answer_en": "If you forget your portal password, you can reset it with 'Forgot password' using the email you signed up with. Otherwise, contact the System Manager to help you reset it."
+        },
+        {
+          "question": "SU'AALKA 4: • Ma jirtaa nidaam e-learning (LMS)? Sidee loo isticmaalaa? (Is there an e-learning system (LMS)? How do I use it?)",
+          "answer": "Haa, waa jiraa. LMS-ka waxaa loo isticmaalaa qaybta online-ka ah ee waxbarashada jaamacadda: is-diiwaangelinta online-ka, casharrada online-ka, attendance-ka iyo imtixaannada.",
+          "keywords": [
+            "nidaam e-learning",
+            "e-learning system",
+            "lms sidee",
+            "sidee loo isticmaalaa lms"
+          ],
+          "answer_en": "Yes. The LMS is used for the university's online learning: online registration, online classes, attendance and exams.",
+          "question_so": "Ma jirtaa nidaam e-learning (LMS)? Sidee loo isticmaalaa?",
+          "question_en": "Is there an e-learning system (LMS)? How do I use it?"
+        },
+        {
+          "question": "SU'AALKA 5: • Goorma ayay furan yihiin computer lab-yada? (When are the computer labs open?)",
+          "answer": "Computer lab-yadu inta badan waxay furan yihiin marka ardaydu leeyihiin xiisad practical ah.",
+          "keywords": [
+            "goorma ayay furan yihiin computer lab",
+            "computer labs open",
+            "computer lab-yada",
+            "computer lab"
+          ],
+          "answer_en": "Computer labs are usually open when students have practical sessions."
+        }
+      ],
+      "title_so": "Xafiiska ICT-ga"
+    },
+    {
+      "key": "Reception / Public Relations",
+      "title": "Reception / Public Relations",
+      "desc": "Soo dhoweynta booqdayaasha, hagidda dadka, iyo su'aalaha guud ee jaamacadda.",
+      "icon": "fa-headset",
+      "faqs": [
+        {
+          "question": "91. Xagee ku taal jaamacadda (cinwaanka iyo jihada)? Where is the university located (address and directions)?",
+          "answer": "Jaamacadda CITYCOT waxay ku taallaa magaalada Boosaaso, Puntland, Soomaaliya. Xarunta weyn (Main Campus) waxay ku taallaa Jidka 30-ka, xaafadda Balade, dhanka galbeed ee Isbitaalka Qaaxada (Bosaso TB Hospital).\nDadka ka imaanaya bartamaha magaalada waxay raacayaan Jidka 30-ka dhanka Balade.\nJaamacaddu sidoo kale waxay leedahay xarumo kale oo ay ka mid yihiin:\nMain Campus – Balade.\nAl-Nakheel Building.\nLanguage Centre – Yasmin Plaza.\nCarmo Campus.",
+          "keywords": [
+            "xagee ku taal jaamacadda",
+            "cinwaanka",
+            "address",
+            "location",
+            "where is the university",
+            "Jaamacaddu xagee bay ku taal?",
+            "How do I get to the campus?",
+            "campus"
+          ],
+          "answer_en": "CITYCOT University is in Bosaso, Puntland, Somalia. The Main Campus is on 30th Road (Jidka 30-ka) in the Balade neighbourhood, west of the Bosaso TB Hospital.\nFrom the city centre, follow 30th Road towards Balade.\nThe university also has other campuses, including:\nMain Campus – Balade.\nAl-Nakheel Building.\nLanguage Centre – Yasmin Plaza.\nCarmo Campus."
+        },
+        {
+          "question": "92. Waa maxay saacadaha shaqada xafiisyada (maalmaha iyo waqtiga)? What are the office working hours (days and times)",
+          "answer": "Saacadaha guud ee shaqada xafiisyada Jaamacadda CITYCOT waa:\nSabti – Khamiis: 7:30 subaxnimo – 12:00 duhurnimo.\nGalabtii: 4:00 – 8:00 fiidnimo.\nJimce: Xiran.",
+          "keywords": [
+            "saacadaha shaqada",
+            "working hours",
+            "office hours",
+            "Xafiisyadu goorma ayay furan yihiin?",
+            "Waqtigee ayay jaamacaddu furantaa?",
+            "Wakhtigee jaamacadda la galaa?",
+            "Wakhtigee lagalaa jamacada?",
+            "Waqtigee lagalaa jaamacada?",
+            "Saacad intee ah ayaa jaamacadda la yimaadaa?",
+            "Goorma ayaa xafiisyada jaamacaddu furmaan?",
+            "Jaamacaddu saacad intee ah ayay furantaa?",
+            "Waa maxay waqtiga shaqada jaamacadda?",
+            "What time do offices open?",
+            "Jimce ma furan yihiin?"
+          ],
+          "answer_en": "General office hours at CITYCOT University:\nSaturday – Thursday: 7:30 am – 12:00 noon.\nAfternoon: 4:00 – 8:00 pm.\nFriday: closed."
+        },
+        {
+          "question": "93. Waa maxay telefoonnada iyo email-ada xafiis kasta? What are the phone numbers and email addresses of each office?",
+          "answer": "Xafiiska Xiriirka Dadweynaha (Public Relations) waxaad kala xiriiri kartaa telefoonka 4999931. Telefoonnada iyo email-ada xafiisyada kale, weydii Reception-ka.",
+          "keywords": [
+            "telefoonnada",
+            "phone numbers",
+            "email addresses",
+            "contact",
+            "lambarka telefoonka",
+            "What is the phone number of the office?",
+            "Sideen ula xiriiraa xafiiska?"
+          ],
+          "answer_en": "You can contact the Public Relations Office on 4999931. For the phone numbers and emails of other offices, please ask at Reception."
+        },
+        {
+          "question": "94. Xafiis kasta xagee ku yaal (dhismaha iyo dabaqa)? Where is each office located (building and floor)?",
+          "answer": "Xafiisyada Jaamacadda CITYCOT waxay ku kala yaallaan xarumaha kala duwan ee jaamacadda. Tusaale: Xafiiska Admission-ka iyo Registrar-ka waxay ku yaallaan Al-Nakheel Building, Dabaqa 2aad (City Campus). Xafiisyada kale, weydii Reception-ka.",
+          "keywords": [
+            "xafiis kasta xagee ku yaal",
+            "office located",
+            "dhismaha",
+            "dabaqa",
+            "building and floor",
+            "Where is the registrar office?",
+            "Xafiiska xagee ku yaal?"
+          ],
+          "answer_en": "CITYCOT University offices are spread across the different campuses. For example, the Admission and Registrar Offices are in the Al-Nakheel Building, 2nd floor (City Campus). For other offices, please ask at Reception."
+        },
+        {
+          "question": "95. Waa maxay website-ka iyo baraha bulshada rasmiga ah? What are the official website and social media pages?",
+          "answer": "Waxaad wararka, ogeysiisyada, barnaamijyada waxbarasho iyo hawlaha Jaamacadda CITYCOT kala socon kartaa website-ka iyo baraha bulshada rasmiga ah.\nWebsite: www.citycot.edu.so\nStudent Portal: CITYCOT Student Portal\nLinkedIn: CITYCOT University – LinkedIn\nBaraha kale ee bulshada sida Facebook, Instagram, TikTok iyo YouTube, fadlan ka raadi magaca CITYCOT University.",
+          "keywords": [
+            "website",
+            "social media",
+            "baraha bulshada",
+            "facebook",
+            "linkedin",
+            "What is the university website?",
+            "Website-ka jaamacadda waa kee?"
+          ],
+          "answer_en": "You can follow CITYCOT University news, announcements, programmes and activities on the official website and social media.\nWebsite: www.citycot.edu.so\nStudent Portal: CITYCOT Student Portal\nLinkedIn: CITYCOT University – LinkedIn\nFor other social media such as Facebook, Instagram, TikTok and YouTube, search for CITYCOT University."
+        },
+        {
+          "question": "96. Yaa lala xiriiraa haddii su'aashaydu aysan ku jirin meelahan? Who should I contact if my question is not covered here?",
+          "answer": "Haddii aadan jawaabta su'aashaada ka helin qaybta FAQ-ga, waxaad si toos ah ula xiriiri kartaa Xafiiska Warbaahinta iyo Xiriirka Dadweynaha (Public Relations Office) ama Maamulka Guud ee Jaamacadda CITYCOT.\nTelefoon: 4999931",
+          "keywords": [
+            "su'aashaydu aysan ku jirin",
+            "not covered",
+            "who should I contact",
+            "public relations",
+            "Yaan la xiriiraa?",
+            "My question is not here, who do I ask?"
+          ],
+          "answer_en": "If you cannot find the answer to your question in the FAQ, you can contact the Public Relations Office or the General Administration of CITYCOT University directly.\nPhone: 4999931"
+        }
+      ],
+      "title_so": "Soo-dhoweynta / Xiriirka Dadweynaha"
+    }
+  ]
+}

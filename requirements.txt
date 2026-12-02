@@ -1,0 +1,4 @@
+Flask==3.0.0
+# Semantic matching (optional: without it the bot uses fuzzy + keyword matching)
+sentence-transformers>=2.2
+gunicorn
